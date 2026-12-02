@@ -3,40 +3,33 @@ export default {
   theme: {
     extend: {
       colors: {
+        obsidian: '#0d0c12',
+        surface: '#15131e',
+        card: '#111018',
+        ink: '#20161e',
+        paper: '#f7f3f8',
+        muted: '#a49cad',
         sakura: {
-          50: '#fff7f9',
-          100: '#fdecef',
-          200: '#f9d1de',
-          300: '#f1b2c7',
-          400: '#e687aa',
-          500: '#d95f8b',
-          600: '#c84574',
-          700: '#a92f5d',
-          800: '#7d2247',
-          900: '#551733'
-        },
-        ink: '#20141a',
-        paper: '#fff8f5'
+          50: '#fff7fa',
+          100: '#fdebf2',
+          200: '#fbdbe6',
+          300: '#f3b6cc',
+          400: '#ea93b3',
+          500: '#dc6b97',
+          600: '#c34d7b',
+          700: '#9e3861',
+          800: '#762849',
+          900: '#4e1a31'
+        }
       },
       fontFamily: {
-        display: ['Noto Serif', 'serif'],
+        display: ['Manrope', 'sans-serif'],
         body: ['Plus Jakarta Sans', 'sans-serif']
       },
       boxShadow: {
-        soft: '0 20px 60px rgba(34, 12, 20, 0.16)'
-      },
-      backgroundImage: {
-        'sakura-hero': 'radial-gradient(circle at 20% 20%, rgba(255, 230, 236, 0.85), transparent 35%), radial-gradient(circle at 80% 15%, rgba(255, 201, 214, 0.55), transparent 30%), linear-gradient(135deg, rgba(255, 244, 248, 0.94), rgba(245, 210, 224, 0.9))'
-      },
-      keyframes: {
-        floatPetal: {
-          '0%': { transform: 'translate3d(0, -12vh, 0) rotate(0deg)', opacity: 0 },
-          '10%': { opacity: 1 },
-          '100%': { transform: 'translate3d(18px, 112vh, 0) rotate(180deg)', opacity: 0 }
-        }
-      },
-      animation: {
-        floatPetal: 'floatPetal 14s linear infinite'
+        panel: '0 24px 80px rgba(0, 0, 0, 0.34)',
+        cardHover: '0 16px 32px rgba(7, 6, 12, 0.56)',
+        modal: '0 28px 100px rgba(0, 0, 0, 0.72)'
       }
     }
   },

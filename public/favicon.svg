@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#171420"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#f3b6cc" stroke-opacity="0.28" stroke-width="3"/>
+  <circle cx="32" cy="18" r="7" fill="#f3b6cc"/>
+  <circle cx="45" cy="28" r="7" fill="#f3b6cc" fill-opacity="0.88"/>
+  <circle cx="40" cy="43" r="7" fill="#f3b6cc" fill-opacity="0.76"/>
+  <circle cx="24" cy="43" r="7" fill="#f3b6cc" fill-opacity="0.76"/>
+  <circle cx="19" cy="28" r="7" fill="#f3b6cc" fill-opacity="0.88"/>
+  <circle cx="32" cy="31" r="4.5" fill="#171420"/>
+</svg>

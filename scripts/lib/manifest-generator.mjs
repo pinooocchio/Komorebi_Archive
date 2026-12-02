@@ -1,13 +1,18 @@
-import { mkdir, readdir, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { PREVIEW_PUBLIC_ROOT } from '../../shared/wallpaper-constants.js';
 import {
   createWallpaperId,
+  getCollectionFromPath,
+  getFormatLabel,
   isFeaturedWallpaper,
-  isImageFile,
+  isSupportedWallpaperFile,
+  isVideoFile,
   titleFromFileName
 } from '../../shared/wallpaper-metadata.js';
+import { analyzeAndBuildPreview } from './media-analyzer.mjs';
 
-export async function collectWallpapers(directoryPath, publicDir) {
+export async function collectWallpaperFiles(directoryPath, publicDir) {
   let entries = [];
 
   try {
@@ -17,39 +22,112 @@ export async function collectWallpapers(directoryPath, publicDir) {
   }
 
   const sortedEntries = [...entries].sort((a, b) => a.name.localeCompare(b.name, 'en'));
-  const wallpapers = [];
+  const files = [];
 
   for (const entry of sortedEntries) {
     const fullPath = path.join(directoryPath, entry.name);
 
     if (entry.isDirectory()) {
-      wallpapers.push(...(await collectWallpapers(fullPath, publicDir)));
+      files.push(...(await collectWallpaperFiles(fullPath, publicDir)));
       continue;
     }
 
-    if (!entry.isFile() || !isImageFile(entry.name)) {
+    if (!entry.isFile() || !isSupportedWallpaperFile(entry.name)) {
       continue;
     }
 
     const relativePath = path.relative(publicDir, fullPath).replace(/\\/g, '/');
-    const title = titleFromFileName(entry.name);
-
-    wallpapers.push({
-      id: createWallpaperId(relativePath),
+    files.push({
+      fullPath,
       fileName: entry.name,
-      title,
-      src: relativePath,
-      alt: title,
-      featured: isFeaturedWallpaper(relativePath, entry.name)
+      relativePath
     });
   }
 
-  return wallpapers;
+  return files;
 }
 
-export async function generateManifestData({ publicDir, wallpapersDir }) {
-  const manifest = await collectWallpapers(wallpapersDir, publicDir);
-  manifest.sort((a, b) => a.src.localeCompare(b.src, 'en'));
+async function mapWithConcurrency(items, limit, worker) {
+  const results = new Array(items.length);
+  let nextIndex = 0;
+
+  async function runWorker() {
+    while (nextIndex < items.length) {
+      const index = nextIndex;
+      nextIndex += 1;
+      results[index] = await worker(items[index], index);
+    }
+  }
+
+  const workers = Array.from({ length: Math.min(limit, items.length) }, () => runWorker());
+  await Promise.all(workers);
+  return results;
+}
+
+async function readSeedMetadata(seedFile) {
+  if (!seedFile) {
+    return {};
+  }
+
+  try {
+    const raw = await readFile(seedFile, 'utf8');
+    const parsed = JSON.parse(raw);
+    return parsed && typeof parsed === 'object' ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+export async function generateManifestData({
+  publicDir,
+  wallpapersDir,
+  previewsDir = path.join(publicDir, PREVIEW_PUBLIC_ROOT),
+  seedFile = null,
+  forcePreview = false
+}) {
+  const files = await collectWallpaperFiles(wallpapersDir, publicDir);
+  files.sort((a, b) => a.relativePath.localeCompare(b.relativePath, 'en'));
+  const seeds = await readSeedMetadata(seedFile);
+
+  const manifest = await mapWithConcurrency(files, 4, async ({ fullPath, fileName, relativePath }) => {
+    const id = createWallpaperId(relativePath);
+    const collection = getCollectionFromPath(relativePath);
+    const relativeInsideWallpapers = path.relative(wallpapersDir, fullPath);
+    const previewFilePath = path.join(previewsDir, `${relativeInsideWallpapers}.webp`);
+    const previewRelativePath = path.relative(publicDir, previewFilePath).replace(/\\/g, '/');
+    const isVideo = isVideoFile(fileName);
+    const inLiveFolder = collection === 'live';
+
+    const mediaInfo = await analyzeAndBuildPreview({
+      sourcePath: fullPath,
+      previewPath: previewFilePath,
+      isVideo,
+      inLiveFolder,
+      forcePreview
+    });
+
+    const seed = seeds[id] || seeds[relativePath] || {};
+    const title = seed.title || titleFromFileName(fileName);
+
+    return {
+      id,
+      fileName,
+      title,
+      collection,
+      kind: seed.kind || mediaInfo.kind,
+      format: getFormatLabel(fileName),
+      src: relativePath,
+      preview: previewRelativePath,
+      alt: seed.alt || title,
+      resolution: seed.resolution || mediaInfo.resolution,
+      width: mediaInfo.width,
+      height: mediaInfo.height,
+      fps: seed.fps ?? mediaInfo.fps,
+      bytes: mediaInfo.bytes,
+      colors: Array.isArray(seed.colors) && seed.colors.length > 0 ? seed.colors : mediaInfo.colors,
+      featured: typeof seed.featured === 'boolean' ? seed.featured : isFeaturedWallpaper(relativePath, fileName)
+    };
+  });
 
   if (manifest.length > 0 && !manifest.some((item) => item.featured)) {
     manifest[0].featured = true;
@@ -58,8 +136,22 @@ export async function generateManifestData({ publicDir, wallpapersDir }) {
   return manifest;
 }
 
-export async function writeWallpaperManifest({ publicDir, wallpapersDir, outputFile }) {
-  const manifest = await generateManifestData({ publicDir, wallpapersDir });
+export async function writeWallpaperManifest({
+  publicDir,
+  wallpapersDir,
+  previewsDir = path.join(publicDir, PREVIEW_PUBLIC_ROOT),
+  outputFile,
+  seedFile = null,
+  forcePreview = false
+}) {
+  const manifest = await generateManifestData({
+    publicDir,
+    wallpapersDir,
+    previewsDir,
+    seedFile,
+    forcePreview
+  });
+
   await mkdir(path.dirname(outputFile), { recursive: true });
   await writeFile(outputFile, `${JSON.stringify(manifest, null, 2)}\n`, 'utf8');
   return manifest;

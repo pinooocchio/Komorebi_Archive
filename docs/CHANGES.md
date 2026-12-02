@@ -1,50 +1,16 @@
-# Cleanup Changes Log
+# Cleanup & Overhaul Changes Log
 
-This document summarizes the structural reorganization, module splits, dead-code removal, and bug fixes completed during Stage 1 on the `cleanup` branch. Runtime features and visual behavior were preserved throughout.
+## Phase 1: Cleanup & Structural Refactor (`cleanup` branch, merged into `main`)
+- Centralized constants and pure metadata helpers into `shared/wallpaper-constants.js` and `shared/wallpaper-metadata.js`.
+- Split monolithic manifest generation into `scripts/generate-wallpaper-manifest.mjs` and `scripts/lib/manifest-generator.mjs`, fixing extensionless stem ID collisions (`00035.jpg` vs `00035.png`), non-deterministic `readdir()` ordering, and stale manifest data (`18` -> `39` entries).
+- Split URL resolution and library logic into `src/utils/public-path.js` and `src/utils/wallpaper-library.js`, added `.env.example` (`VITE_BASE_PATH`), and added automated tests under `tests/` (`npm test`).
+- Fixed Tailwind opacity classes, `url(...)` quoting/URI segment encoding (`00004 (1).jpg`), modal accessibility, and removed dead code/fonts/CSS/empty `src/assets/`.
 
----
+## Phase 2: Full UI, Theme & Media Pipeline Overhaul (`main`)
+Inspired by the reference gallery study in [REFERENCE_NOTES.md](file:///f:/Komorebi_Archive/docs/REFERENCE_NOTES.md) while retaining Komorebi Archive's identity and modular React/Vite architecture:
 
-## 1. Separated & Reorganized Directories
-
-| Before | After | Reason |
-| --- | --- | --- |
-| *(did not exist)* | `shared/wallpaper-constants.js` | Centralized duplicated constants (`DEFAULT_BASE_PATH`, `WALLPAPER_PUBLIC_ROOT`, `HERO_WALLPAPER_PATH`, `IMAGE_EXTENSIONS`, `FEATURED_NAME_PATTERN`) in one place for Vite config, scripts, and runtime code. |
-| `src/utils/wallpaper.js` + `scripts/generate-wallpaper-manifest.mjs` | `shared/wallpaper-metadata.js` | Consolidated duplicated `titleFromFileName`, `isImageFile`, and `isFeaturedWallpaper` helpers so build scripts and app code share identical logic. |
-| `src/utils/wallpaper.js` | `src/utils/public-path.js` | Split URL resolution (`normalizeBasePath`, `encodePublicSegments`, `resolvePublicPath`) into its own focused module. |
-| `src/hooks/useWallpaperLibrary.js` (mixed logic) | `src/utils/wallpaper-library.js` + `src/hooks/useWallpaperLibrary.js` | Extracted pure manifest normalization and featured wallpaper selection into `src/utils/wallpaper-library.js`, keeping `useWallpaperLibrary.js` as a thin memoized React hook. |
-| `scripts/generate-wallpaper-manifest.mjs` (monolithic) | `scripts/generate-wallpaper-manifest.mjs` + `scripts/lib/manifest-generator.mjs` | Separated CLI entrypoint from recursive filesystem traversal, sorting, and manifest serialization so the generator can be unit-tested. |
-| `src/data/wallpaperManifest.json` | `src/data/wallpaper-manifest.json` | Standardized non-component filename to `kebab-case` and regenerated from disk (`18` -> `39` entries). |
-| *(did not exist)* | `src/hooks/useEscapeKey.js` | Extracted reusable Escape-key listener hook for modal accessibility. |
-| `src/assets/` | *(removed)* | Removed empty unused directory inside `src/`. |
-| *(did not exist)* | `tests/` | Added unit and manifest-sync tests using Node's built-in `node:test` runner (`npm test`). |
-| *(did not exist)* | `docs/` | Added `ARCHITECTURE.md`, `FLAWS.md`, and `CHANGES.md` to separate documentation cleanly from root and source code. |
-| *(did not exist)* | `.env.example` | Documented `VITE_BASE_PATH` and updated `.gitignore` to exclude `.env` and `.env*.local`. |
-
----
-
-## 2. Flaws Fixed
-
-### Manifest & Build Pipeline
-- **Fixed ID collision bug (`scripts/lib/manifest-generator.mjs`, `shared/wallpaper-metadata.js`):** Preserved file extensions in `id` (`wallpapers/sakura/00035.jpg` vs `wallpapers/sakura/00035.png`) instead of stripping extensions.
-- **Fixed stale committed manifest (`src/data/wallpaper-manifest.json`, `package.json`):** Regenerated the manifest to include all 39 wallpapers under `public/wallpapers/` and wired `"prebuild": "npm run generate:wallpapers"` so builds always stay up to date.
-- **Fixed non-deterministic directory ordering (`scripts/lib/manifest-generator.mjs`):** Sorted directory entries and final manifest records deterministically across OSes.
-- **Fixed configurable base path (`vite.config.js`, `.env.example`):** Replaced hardcoded `base: '/Komorebi_Archive/'` with `VITE_BASE_PATH || DEFAULT_BASE_PATH` while keeping `/Komorebi_Archive/` as default.
-
-### Runtime Safety, URL Handling & Styling
-- **Fixed dropped Tailwind opacity utilities (`src/components/Hero.jsx`, `src/components/WallpaperCard.jsx`):** Converted invalid Tailwind v3 scale suffixes (`bg-white/6`, `border-white/8`, `border-white/12`, `text-[#f1d7d8]/82`) to valid arbitrary opacity classes (`bg-white/[0.06]`, `border-white/[0.08]`, `border-white/[0.12]`, `text-[#f1d7d8]/[0.82]`).
-- **Fixed special-character URLs (`src/components/Hero.jsx`, `src/utils/public-path.js`):** Quoted `url("${wallpaper.src}")` and URI-encoded path segments idempotently so filenames with spaces/parentheses (e.g. `00004 (1).jpg`) work reliably.
-- **Fixed `resolvePublicPath` & `titleFromFileName` edge cases (`src/utils/public-path.js`, `shared/wallpaper-metadata.js`):** Guarded against missing/non-string inputs, extensionless/dotfile names in `isImageFile()`, double base-path prefixing, and undefined `import.meta.env` outside Vite.
-- **Fixed dark theme `color-scheme` (`src/styles/index.css`):** Changed `:root { color-scheme: light; }` to `color-scheme: dark;` and honored `@media (prefers-reduced-motion: reduce)` for petal animations.
-- **Added image load error fallback (`src/components/WallpaperCard.jsx`):** Added `onError` state to render the gradient fallback if an image fails to load.
-
-### Accessibility
-- **Fixed modal accessibility & download safety (`src/components/WallpaperModal.jsx`):** Added `role="dialog"`, `aria-modal="true"`, `aria-labelledby`, Escape-key dismissal (`useEscapeKey`), body scroll lock, explicit `type="button"`, `download={wallpaper.fileName || true}`, and disabled fallback when `wallpaper.src` is absent.
-- **Fixed card & decorative element accessibility (`src/components/WallpaperCard.jsx`, `src/components/FloatingPetals.jsx`):** Added per-item `aria-label` and `type="button"` on card buttons, and `aria-hidden="true"` on floating petals.
-
-### Dead Code & Unused Assets Removed
-- Removed unused `ensureManifestBase()` and `readFile` import from `scripts/generate-wallpaper-manifest.mjs`.
-- Removed unused `favorites`, `favoriteCount`, `toggleFavorite`, `isFavorite` localStorage plumbing (which also lacked `Array.isArray` and `localStorage.setItem` `try/catch` guards) and unused `favoritesCount` prop across `useWallpaperLibrary.js`, `HomePage.jsx`, and `Hero.jsx`.
-- Removed unused `Cormorant Garamond` font request from `index.html`.
-- Removed unused CSS classes (`.text-balance`, `.washi-texture`, `.grain`, `.hide-scrollbar`) from `src/styles/index.css`.
-- Removed unused Tailwind theme keys (`mist`, `lantern`, `shadow.glow`, `drift`, `pulseGlow`) from `tailwind.config.js`.
-- Removed leftover AI chat prompt artifact from `README.md`.
+- **Obsidian + Sakura Studio Theme:** Replaced the maroon full-bleed hero layout, floating petals overlay (`FloatingPetals.jsx` removed), and mismatched light modal with a cohesive dark obsidian canvas (`#0d0c12`), `Manrope` + `Plus Jakarta Sans` typography, soft sakura-blossom accents (`#f3b6cc`), top `Header`, editorial `Hero` with collection stats & compact Featured Scene card, framed library container, and `Footer` (plus `public/favicon.svg`).
+- **Automated WebP Previews & Rich Metadata (`scripts/lib/media-analyzer.mjs`):** Added `sharp` devDependency (with optional `ffmpeg`/`ffprobe` support for video files) to generate `520×325` WebP grid thumbnails under `public/previews/` (reducing initial gallery payload from 147.81 MB to ~727 KB), extract resolution/format/bytes/FPS, detect animated GIFs/videos (`live` vs `still`), and tag up to 3 dominant mood colors via HSV bucketing.
+- **Interactive Filtering, Sorting & Pagination (`LibraryToolbar.jsx`, `WallpaperGrid.jsx`):** Added collection tabs (`All scenes`, folder collections, `Saved`), instant search (`/` hotkey), `All / Still / Live` filter pills with scoped counts, sort selector, 9 mood color swatches, `Clear filters`, `4`-column landscape (`16:10`) CSS Grid, and `24`-item batch `Load more` pagination.
+- **Favorites & Studio Lightbox Modal (`favorites-storage.js`, `WallpaperCard.jsx`, `WallpaperModal.jsx`):** Implemented guarded `localStorage` favorites with card/modal save toggles and a `Saved` view, uncropped `object-contain` modal image preview, `<video controls autoPlay loop playsInline>` live video playback, `←`/`→` item navigation, clickable color filter tags, and direct original downloads.
+- **Automated Tests (`tests/`):** Expanded unit and integration tests covering HSV color classification, `sharp` WebP preview creation, live video/GIF classification, filtering, sorting, and guarded `localStorage` persistence.

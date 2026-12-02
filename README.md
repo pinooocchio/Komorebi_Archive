@@ -1,11 +1,18 @@
 # Komorebi Archive
 
-Komorebi Archive is a static wallpaper gallery built with React, Vite, Tailwind CSS, and Framer Motion. It indexes curated artwork stored under `public/wallpapers/` into a static JSON manifest at build time and serves a responsive gallery with a fullscreen preview and download modal.
+**Komorebi Archive** is a browsable gallery of curated still and live wallpapers built with React, Vite, Tailwind CSS, and Framer Motion. It pairs an obsidian dark studio interface with a Sakura-accented palette, automated WebP preview generation, mood color filtering, saved favorites, and full-resolution preview/download support.
+
+## Features
+
+- **Still & Live Wallpaper Support:** Indexes static images (`.jpg`, `.jpeg`, `.png`, `.webp`, `.avif`, `.gif`) and live video/animated wallpapers (`.mp4`, `.webm`, `.mov`, `.mkv`, `.avi`, multi-frame `.gif`).
+- **Lightweight Grid Previews:** Generates `520×325` WebP thumbnails (`public/previews/`) via `sharp` (with optional `ffmpeg`/`ffprobe` support for video poster frames & FPS) so the gallery stays fast while serving originals on inspect/download.
+- **Interactive Discovery:** Collection tabs (`All scenes`, folder collections, `Saved`), real-time search (`/` shortcut), `All / Still / Live` type tabs, 9 mood color swatches, sort selector (`Featured`, `Name A–Z`, `Resolution`, `File size`), and batch pagination (`Load more`).
+- **Lightbox Inspection:** Uncropped `object-contain` preview modal with `<video>` playback for live scenes, `←` / `→` keyboard navigation, `Escape` / backdrop close, clickable color mood chips, local favorites persistence, and direct original download.
 
 ## Prerequisites
 
-- Node.js 18+ (verified on Node v24.12.0)
-- npm
+- Node.js 18+ (verified on Node v24.12.0) and npm
+- Optional: `ffmpeg` and `ffprobe` on `PATH` for extracting poster frames and FPS from live video wallpapers (falls back to a clean placeholder if absent)
 
 ## Quick Start
 
@@ -13,42 +20,43 @@ Komorebi Archive is a static wallpaper gallery built with React, Vite, Tailwind 
 # Install dependencies
 npm install
 
-# Optional: copy environment template if deploying under a custom subpath
+# Optional: configure custom base path
 Copy-Item .env.example .env
 
-# Scan public/wallpapers and regenerate src/data/wallpaper-manifest.json
+# Generate WebP thumbnails and src/data/wallpaper-manifest.json
 npm run generate:wallpapers
 
-# Start the Vite development server
+# Start the development server
 npm run dev
 ```
 
 ## Available Scripts
 
 - `npm run dev` — start the Vite development server (`0.0.0.0`)
-- `npm test` — run unit and manifest integrity tests using `node --test`
-- `npm run generate:wallpapers` — scan `public/wallpapers/` and write `src/data/wallpaper-manifest.json`
-- `npm run build` — automatically regenerate the wallpaper manifest (`prebuild`) and build the production bundle into `dist/`
-- `npm run preview` — locally preview the production bundle (`0.0.0.0`)
+- `npm test` — run unit, media-analysis, and manifest integrity tests (`node --test`)
+- `npm run generate:wallpapers` — scan `public/wallpapers/`, generate WebP previews in `public/previews/`, and update `src/data/wallpaper-manifest.json` (pass `-- --force` to rebuild all thumbnails)
+- `npm run build` — regenerate manifest/previews (`prebuild`) and build the production bundle into `dist/`
+- `npm run preview` — preview the production build locally (`0.0.0.0`)
 - `npm run deploy` — publish `dist/` manually via `gh-pages` (CI also deploys pushes to `main` via `.github/workflows/deploy.yml`)
 
 ## Environment Configuration
 
-Copy `.env.example` to `.env` when you need to override defaults:
+Copy `.env.example` to `.env` when overriding defaults:
 
-- `VITE_BASE_PATH` — base URL path for Vite assets and routing (defaults to `/Komorebi_Archive/` for GitHub Pages)
+- `VITE_BASE_PATH` — base URL path for Vite assets and routing (defaults to `/Komorebi_Archive/`)
 
 ## Project Structure
 
-- `public/wallpapers/` — static wallpaper assets organized by collection (`hero/`, `sakura/`)
-- `shared/` — constants and pure metadata helpers shared between build scripts and the frontend app
-- `scripts/` — CLI script and modular generator building `src/data/wallpaper-manifest.json`
-- `src/` — deployable React application source (`components/`, `data/`, `hooks/`, `layouts/`, `pages/`, `styles/`, `utils/`)
-- `tests/` — automated unit and manifest integrity tests (`node --test`)
-- `docs/` — architecture overview, flaw audit, and cleanup changelog
+- `public/wallpapers/` — original wallpaper media grouped by collection (`hero/`, `sakura/`, optional `live/`)
+- `public/previews/` — generated `520×325` WebP thumbnails for fast gallery rendering
+- `shared/` — single-source constants (`wallpaper-constants.js`) and pure metadata/formatting helpers (`wallpaper-metadata.js`)
+- `scripts/` — CLI runner (`generate-wallpaper-manifest.mjs`) and modular media analysis & manifest builder (`scripts/lib/`)
+- `src/` — React application (`components/`, `data/`, `hooks/`, `layouts/`, `pages/`, `styles/`, `utils/`)
+- `tests/` — automated unit and manifest-sync tests (`node --test`)
+- `docs/` — architecture, flaw audit, reference notes, and changelog
 
-## Adding or Removing Wallpapers
+## Adding Wallpapers
 
-1. Add or remove image files (`.jpg`, `.jpeg`, `.png`, `.webp`, `.avif`) under `public/wallpapers/`.
-2. Run `npm run generate:wallpapers` (or `npm run build`, which triggers it via `prebuild`).
-3. Run `npm test` to confirm the committed manifest matches `public/wallpapers/` with unique IDs.
+1. Place still images into `public/wallpapers/<collection>/` (e.g. `sakura/`) or video/animated scenes into `public/wallpapers/live/`.
+2. Run `npm run generate:wallpapers` (or `npm run build`).
+3. Run `npm test` to verify all previews and manifest entries match cleanly.
