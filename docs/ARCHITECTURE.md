@@ -9,7 +9,8 @@
 - **Build Tool & Dev Server:** Vite 6 (`vite`, `@vitejs/plugin-react`)
 - **Styling:** Tailwind CSS 3 (`tailwindcss`, `postcss`, `autoprefixer`) + custom global CSS (`src/styles/index.css`)
 - **Animation:** Framer Motion 12 (`framer-motion`)
-- **Tooling / Asset Manifest:** Node.js ESM script (`scripts/generate-wallpaper-manifest.mjs`)
+- **Tooling / Asset Manifest:** Node.js ESM script (`scripts/generate-wallpaper-manifest.mjs` + `scripts/lib/manifest-generator.mjs`)
+- **Testing:** Node.js built-in test runner (`node:test`, `node:assert/strict`)
 - **Hosting / Deployment:** GitHub Pages via GitHub Actions (`.github/workflows/deploy.yml`) and optional local `gh-pages` CLI (`package.json`)
 - **Backend / Server:** None. This is a purely client-side static application with build-time manifest generation.
 
@@ -17,19 +18,25 @@
 
 ## 2. Install, Run, Build, and Test
 
-**Prerequisites:** Node.js 18+ (tested on Node v24.12.0) and npm.
+**Prerequisites:** Node.js 18+ (verified on Node v24.12.0) and npm.
 
 ```powershell
 # Install dependencies
 npm install
 
-# Scan public/wallpapers and regenerate src/data/wallpaperManifest.json
+# Optional: configure custom base path (defaults to /Komorebi_Archive/)
+Copy-Item .env.example .env
+
+# Scan public/wallpapers and regenerate src/data/wallpaper-manifest.json
 npm run generate:wallpapers
 
-# Start development server (binds 0.0.0.0, served under /Komorebi_Archive/)
+# Run unit and manifest integrity tests
+npm test
+
+# Start development server (binds 0.0.0.0, served under VITE_BASE_PATH)
 npm run dev
 
-# Build production bundle into dist/
+# Build production bundle into dist/ (runs generate:wallpapers via prebuild)
 npm run build
 
 # Preview production build locally
@@ -39,108 +46,130 @@ npm run preview
 npm run deploy
 ```
 
-**Tests:** No test suite or `npm test` script currently exists in the repository.
-
 ---
 
 ## 3. Entry Points and Folder Structure
 
 ### Entry Points
-- `index.html` — HTML shell loading Google Fonts and mounting `/src/main.jsx` into `#root`.
+- `index.html` — HTML shell loading `Noto Serif` and `Plus Jakarta Sans` fonts and mounting `/src/main.jsx` into `#root`.
 - `src/main.jsx` — React 18 browser entry point wrapping `<App />` in `<React.StrictMode>` and importing `src/styles/index.css`.
-- `scripts/generate-wallpaper-manifest.mjs` — CLI script entry point that scans `public/wallpapers` and writes `src/data/wallpaperManifest.json`.
-- `.github/workflows/deploy.yml` — CI/CD entry point triggered on pushes to `main` or manual dispatch; regenerates the manifest, builds `dist/`, and deploys to GitHub Pages.
+- `scripts/generate-wallpaper-manifest.mjs` — CLI script entry point that scans `public/wallpapers` and writes `src/data/wallpaper-manifest.json`.
+- `.github/workflows/deploy.yml` — CI/CD workflow triggered on pushes to `main` or manual dispatch; regenerates the manifest, builds `dist/`, and deploys to GitHub Pages.
+
+### Naming Convention
+- **React components, pages, and layouts:** `PascalCase.jsx` (`Hero.jsx`, `HomePage.jsx`, `AppLayout.jsx`)
+- **React hooks:** `useCamelCase.js` (`useWallpaperLibrary.js`, `useEscapeKey.js`)
+- **Shared modules, utilities, scripts, data, and tests:** `kebab-case` (`wallpaper-constants.js`, `public-path.js`, `wallpaper-manifest.json`, `manifest-generator.mjs`, `*.test.mjs`)
 
 ### Folder & File Map
 
 ```text
 Komorebi_Archive/
 ├── .github/workflows/deploy.yml       # GitHub Actions CI workflow for Pages build & deploy
-├── .gitignore                         # Ignores node_modules, dist, .DS_Store, and *.log
+├── .env.example                       # Example environment variables (VITE_BASE_PATH)
+├── .gitignore                         # Ignores node_modules, dist, .DS_Store, *.log, and .env*
 ├── index.html                         # Root HTML document and font links
 ├── package.json                       # Package metadata, dependencies, and npm scripts
 ├── package-lock.json                  # Exact dependency lockfile
 ├── postcss.config.js                  # PostCSS pipeline enabling Tailwind and Autoprefixer
-├── README.md                          # Project overview and usage instructions
-├── tailwind.config.js                 # Tailwind theme tokens, custom colors, and animations
-├── vite.config.js                     # Vite config with /Komorebi_Archive/ base path
+├── README.md                          # Project overview, layout, and usage instructions
+├── tailwind.config.js                 # Tailwind theme tokens, colors, and petal animation
+├── vite.config.js                     # Vite config reading VITE_BASE_PATH (default /Komorebi_Archive/)
+├── docs/
+│   ├── ARCHITECTURE.md                # System overview, setup, structure, data flow, assumptions
+│   ├── CHANGES.md                     # Record of structural cleanup moves and fixes
+│   └── FLAWS.md                       # Prioritized audit of codebase flaws
 ├── public/
 │   └── wallpapers/                    # Static image assets copied verbatim to dist/wallpapers/
 │       ├── hero/                      # Dedicated hero banner image (hero.png)
 │       └── sakura/                    # Main collection of wallpaper images (38 files)
 ├── scripts/
-│   └── generate-wallpaper-manifest.mjs # Scans public/wallpapers to generate JSON manifest
-└── src/
-    ├── App.jsx                        # Root React component wrapping HomePage in AppLayout
-    ├── main.jsx                       # Mounts React tree into #root
-    ├── assets/                        # Empty unused directory (untracked by Git)
-    ├── components/
-    │   ├── FloatingPetals.jsx         # Renders 16 animated falling sakura petals
-    │   ├── Hero.jsx                   # Full-width featured wallpaper banner with intro copy
-    │   ├── WallpaperCard.jsx          # Clickable thumbnail card in the gallery grid
-    │   ├── WallpaperGrid.jsx          # Multi-column gallery grid and empty-state fallback
-    │   └── WallpaperModal.jsx         # Fullscreen lightbox modal with image preview & download
-    ├── data/
-    │   └── wallpaperManifest.json     # Static JSON catalog generated from public/wallpapers
-    ├── hooks/
-    │   └── useWallpaperLibrary.js     # Loads/normalizes manifest, selects hero, tracks favorites
-    ├── layouts/
-    │   └── AppLayout.jsx              # Dark gradient background, atmospheric overlays, petals layer
-    ├── pages/
-    │   └── HomePage.jsx               # Coordinates wallpaper data, selected modal state, and layout
-    ├── styles/
-    │   └── index.css                  # Tailwind directives, base document styles, utility classes
-    └── utils/
-        └── wallpaper.js               # Public path prefix resolution and filename formatting
+│   ├── generate-wallpaper-manifest.mjs # CLI runner writing src/data/wallpaper-manifest.json
+│   └── lib/
+│       └── manifest-generator.mjs     # Recursive deterministic wallpaper scanner & manifest builder
+├── shared/
+│   ├── wallpaper-constants.js         # Single source of truth for base path, paths, extensions, patterns
+│   └── wallpaper-metadata.js          # Pure filename, extension, ID, and featured helpers
+├── src/
+│   ├── App.jsx                        # Root React component wrapping HomePage in AppLayout
+│   ├── main.jsx                       # Mounts React tree into #root
+│   ├── components/
+│   │   ├── FloatingPetals.jsx         # Decorative animated falling sakura petals (aria-hidden)
+│   │   ├── Hero.jsx                   # Full-width featured wallpaper banner with intro copy
+│   │   ├── WallpaperCard.jsx          # Clickable thumbnail card with fallback error handling
+│   │   ├── WallpaperGrid.jsx          # Responsive gallery grid and empty-state fallback
+│   │   └── WallpaperModal.jsx         # Accessible dialog modal (Escape, ARIA, scroll lock, download)
+│   ├── data/
+│   │   └── wallpaper-manifest.json    # Auto-generated JSON catalog from public/wallpapers (39 entries)
+│   ├── hooks/
+│   │   ├── useEscapeKey.js            # Reusable window Escape-key listener hook
+│   │   └── useWallpaperLibrary.js     # Memoized React hook exposing normalized wallpapers and hero
+│   ├── layouts/
+│   │   └── AppLayout.jsx              # Dark gradient background, atmospheric overlays, petals layer
+│   ├── pages/
+│   │   └── HomePage.jsx               # Coordinates wallpaper data, selected modal state, and layout
+│   ├── styles/
+│   │   └── index.css                  # Tailwind directives, dark color-scheme, reduced-motion, glow
+│   └── utils/
+│       ├── public-path.js             # Base-aware public URL resolution & segment URI-encoding
+│       └── wallpaper-library.js       # Pure manifest normalization & featured wallpaper selection
+└── tests/
+    ├── manifest-generator.test.mjs    # Tests deterministic sorting, ID uniqueness, and manifest sync
+    ├── public-path.test.mjs           # Tests base-path normalization and segment URI encoding
+    └── wallpaper-metadata.test.mjs    # Tests extension checks, formatting, normalization, and featured logic
 ```
 
 ---
 
 ## 4. Data Flow and Module Dependencies
 
-1. **Build-Time Asset Indexing:**
+1. **Shared Configuration & Metadata (`shared/`):**
+   - `shared/wallpaper-constants.js` holds `DEFAULT_BASE_PATH`, `WALLPAPER_PUBLIC_ROOT`, `HERO_WALLPAPER_PATH`, `IMAGE_EXTENSIONS`, and `FEATURED_NAME_PATTERN`.
+   - `shared/wallpaper-metadata.js` provides `getFileExtension`, `isImageFile`, `titleFromFileName`, `createWallpaperId`, and `isFeaturedWallpaper`.
+   - Both the Node manifest generator (`scripts/`) and the Vite/React app (`vite.config.js`, `src/utils/`) import from `shared/` with zero duplication.
+
+2. **Build-Time Asset Indexing (`scripts/`):**
    - Media files live under `public/wallpapers/<collection>/<filename>`.
-   - `scripts/generate-wallpaper-manifest.mjs` recursively walks `public/wallpapers/`, filters by image extensions (`.jpg`, `.jpeg`, `.png`, `.webp`, `.avif`), derives titles and featured flags, and writes `src/data/wallpaperManifest.json`.
-   - In GitHub Actions (`.github/workflows/deploy.yml`), `npm run generate:wallpapers` runs right before `npm run build` so the deployed bundle includes all assets on disk.
+   - `scripts/generate-wallpaper-manifest.mjs` invokes `writeWallpaperManifest()` in `scripts/lib/manifest-generator.mjs`, which recursively scans `public/wallpapers/`, sorts entries deterministically, filters via `isImageFile()`, builds collision-free IDs (`wallpapers/<collection>/<filename>`), and writes `src/data/wallpaper-manifest.json`.
+   - `package.json` wires `prebuild` to `npm run generate:wallpapers`, and `.github/workflows/deploy.yml` also executes it before `npm run build`.
 
-2. **Runtime Data Loading & Normalization:**
-   - `src/hooks/useWallpaperLibrary.js` imports `src/data/wallpaperManifest.json` directly (bundled by Vite).
-   - Each manifest entry passes through `normalizeWallpaper()`, which resolves `src` using `resolvePublicPath()` in `src/utils/wallpaper.js` (prepending `import.meta.env.BASE_URL`, configured as `/Komorebi_Archive/` in `vite.config.js`).
-   - `buildLibrary()` picks `featuredWallpaper` by checking:
-     1. Exact match for `/wallpapers/hero/hero.png`, then
-     2. First entry with `featured: true`, then
-     3. Filename/title matching `/hero|reference|sakura-spring|kyoto/i`, then
-     4. First item in the array (or `null`).
+3. **Runtime Data Loading & Normalization (`src/utils/` & `src/hooks/`):**
+   - `src/hooks/useWallpaperLibrary.js` memoizes `buildWallpaperLibrary(rawManifest)` from `src/utils/wallpaper-library.js`.
+   - `normalizeWallpaper()` formats missing titles via `titleFromFileName()` and resolves `src` with `resolvePublicPath()` (`src/utils/public-path.js`), which prefixes `import.meta.env.BASE_URL` (default `/Komorebi_Archive/`) and encodes special filename segments such as spaces and parentheses.
+   - `selectFeaturedWallpaper()` picks the hero in order: `HERO_WALLPAPER_PATH` (`wallpapers/hero/hero.png`), `featured: true`, `FEATURED_NAME_PATTERN`, or the first wallpaper.
 
-3. **UI Rendering & Interaction:**
-   - `src/App.jsx` renders `AppLayout` (`src/layouts/AppLayout.jsx`), which provides the layered radial gradient background and `FloatingPetals` (`src/components/FloatingPetals.jsx`).
-   - `HomePage` (`src/pages/HomePage.jsx`) consumes `useWallpaperLibrary()` and maintains local `selectedWallpaper` state:
-     - Passes `featured` to `Hero` (`src/components/Hero.jsx`).
-     - Passes `wallpapers` and `setSelectedWallpaper` to `WallpaperGrid` (`src/components/WallpaperGrid.jsx`), which renders `WallpaperCard` (`src/components/WallpaperCard.jsx`) items.
-     - Clicking any card opens `WallpaperModal` (`src/components/WallpaperModal.jsx`), displaying a larger preview and a direct `<a download>` link to `wallpaper.src`.
+4. **UI Rendering & Interaction (`src/pages/`, `src/components/`, `src/layouts/`):**
+   - `App.jsx` wraps `HomePage` inside `AppLayout` (`FloatingPetals` + layered dark gradients).
+   - `HomePage.jsx` renders `Hero`, `WallpaperGrid` -> `WallpaperCard`, and `WallpaperModal` (with `useEscapeKey` dismissal, ARIA dialog attributes, body scroll lock, and safe download links).
 
 ```text
-public/wallpapers/* ──(generate-wallpaper-manifest.mjs)──▶ src/data/wallpaperManifest.json
-                                                                    │
-                                                                    ▼
-src/utils/wallpaper.js ◀── src/hooks/useWallpaperLibrary.js ◀───────┘
-                                    │
-                                    ▼
-                          src/pages/HomePage.jsx
-                         ╱          │           ╲
-                        ▼           ▼            ▼
-                    Hero.jsx  WallpaperGrid  WallpaperModal
-                                    │
-                                    ▼
-                              WallpaperCard
+                    shared/wallpaper-constants.js & shared/wallpaper-metadata.js
+                   ╱                        │                                  ╲
+                  ▼                         ▼                                   ▼
+           vite.config.js     scripts/lib/manifest-generator.mjs      src/utils/public-path.js
+                                            │                         src/utils/wallpaper-library.js
+                                            ▼                                   │
+public/wallpapers/* ──────▶ src/data/wallpaper-manifest.json ───────────────────┘
+                                                                                │
+                                                                                ▼
+                                                                  src/hooks/useWallpaperLibrary.js
+                                                                                │
+                                                                                ▼
+                                                                      src/pages/HomePage.jsx
+                                                                     ╱          │           ╲
+                                                                    ▼           ▼            ▼
+                                                                Hero.jsx  WallpaperGrid  WallpaperModal
+                                                                                │
+                                                                                ▼
+                                                                          WallpaperCard
 ```
 
 ---
 
 ## 5. Unclear Areas and Assumptions
 
-1. **Inclusion of `hero.png` in the Gallery Grid:** `scripts/generate-wallpaper-manifest.mjs` scans all subfolders under `public/wallpapers/`, including `hero/hero.png`. Consequently, `hero.png` appears both as the `Hero` background and as the first card inside `WallpaperGrid`. It is assumed this current behavior is intentional and should be preserved during Stage 1 restructuring.
-2. **Incomplete Favorites Feature:** `useWallpaperLibrary.js` persists a `komorebi-archive:favorites` key in `localStorage` and exposes `favorites`, `favoriteCount`, `toggleFavorite`, and `isFavorite`, and `HomePage.jsx` passes `favoritesCount` to `Hero.jsx`, yet no component renders or triggers favorites. It is assumed this is leftover/unwired scaffolding from an earlier iteration.
-3. **Remnants of an Earlier Light Theme:** `index.html` loads `Cormorant Garamond`, `src/styles/index.css` declares `color-scheme: light`, `.washi-texture`, and `.grain`, `WallpaperGrid` empty state uses `bg-white/55 text-ink`, and `WallpaperModal` uses `bg-paper text-ink`, while `AppLayout` and `Hero` use a dark `#150a10` theme. It is assumed the dark theme is the current intended design and the light-theme modals/empty-state styling are intentional current behavior unless confirmed otherwise.
-4. **Collection Naming vs. Content:** Images are stored under `public/wallpapers/sakura/`, although many images depict general anime characters and night scenes rather than cherry blossoms. No folder renaming of `public/wallpapers/sakura/` is assumed necessary in Stage 1 so existing asset URLs remain unchanged.
-5. **Dual Deployment Configs:** `.github/workflows/deploy.yml` deploys via `actions/deploy-pages@v4`, while `package.json` also provides `"deploy": "gh-pages -d dist"`. It is assumed both deployment workflows should continue to work.
+1. **Inclusion of `hero.png` in the Gallery Grid:** `scripts/lib/manifest-generator.mjs` scans all subfolders under `public/wallpapers/`, including `hero/hero.png`, so `hero.png` appears both in `Hero` and as the first card in `WallpaperGrid`. This existing behavior was preserved during Stage 1.
+2. **Dark/Light Modal Styling Contrast:** `AppLayout` and `Hero` use a dark `#150a10` theme, while `WallpaperModal` (`bg-paper text-ink`) and `WallpaperGrid` empty state (`bg-white/55 text-ink`) use a light card surface. Stage 1 fixed `:root { color-scheme: dark; }` and dropped Tailwind opacity modifiers without altering intentional modal/card surface colors.
+3. **Collection Naming vs. Content:** Images are stored under `public/wallpapers/sakura/`, though many files depict general anime characters and night scenes. Existing asset filenames and paths were preserved in Stage 1 so external/cached URLs remain unchanged.
+4. **Dual Deployment Configs:** `.github/workflows/deploy.yml` deploys via `actions/deploy-pages@v4`, while `package.json` retains `"deploy": "gh-pages -d dist"` for manual publishing. Both remain intact.
+5. **Dev/Preview `0.0.0.0` Host Binding:** `vite.config.js` binds `server.host` and `preview.host` to `'0.0.0.0'` for LAN testing, preserved for compatibility.
