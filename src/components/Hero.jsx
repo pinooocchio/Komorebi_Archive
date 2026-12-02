@@ -1,9 +1,9 @@
 import { motion } from 'framer-motion';
 
-export function Hero({ wallpaper, favoritesCount }) {
+export function Hero({ wallpaper }) {
   const backdropStyle = wallpaper?.src
     ? {
-        backgroundImage: `linear-gradient(180deg, rgba(18, 8, 12, 0.18), rgba(19, 8, 12, 0.4) 56%, rgba(15, 7, 11, 0.76)), url(${wallpaper.src})`
+        backgroundImage: `linear-gradient(180deg, rgba(18, 8, 12, 0.18), rgba(19, 8, 12, 0.4) 56%, rgba(15, 7, 11, 0.76)), url("${wallpaper.src}")`
       }
     : undefined;
 
@@ -22,7 +22,7 @@ export function Hero({ wallpaper, favoritesCount }) {
               initial={{ y: 18, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ duration: 0.7, ease: 'easeOut' }}
-              className="relative z-10 inline-flex rounded-full border border-white/12 bg-white/6 px-4 py-1.5 text-[0.68rem] tracking-[0.32em] text-[#f0c0c7] backdrop-blur-md"
+              className="relative z-10 inline-flex rounded-full border border-white/[0.12] bg-white/[0.06] px-4 py-1.5 text-[0.68rem] tracking-[0.32em] text-[#f0c0c7] backdrop-blur-md"
             >
               Kyoto spring stillness
             </motion.span>
@@ -40,7 +40,7 @@ export function Hero({ wallpaper, favoritesCount }) {
               initial={{ y: 24, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ duration: 0.7, delay: 0.14, ease: 'easeOut' }}
-              className="relative z-10 mt-5 max-w-2xl text-sm leading-7 text-[#f1d7d8]/82 md:text-base"
+              className="relative z-10 mt-5 max-w-2xl text-sm leading-7 text-[#f1d7d8]/[0.82] md:text-base"
             >
               A quiet collection of cinematic wallpapers inspired by drifting petals, lantern light, and the gentle
               stillness of Kyoto evenings.

@@ -5,10 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "prebuild": "npm run generate:wallpapers",
     "build": "vite build",
     "preview": "vite preview",
     "deploy": "gh-pages -d dist",
-    "generate:wallpapers": "node scripts/generate-wallpaper-manifest.mjs"
+    "generate:wallpapers": "node scripts/generate-wallpaper-manifest.mjs",
+    "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {
     "framer-motion": "^12.23.12",

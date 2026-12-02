@@ -5,14 +5,14 @@ import { WallpaperModal } from '../components/WallpaperModal';
 import { useWallpaperLibrary } from '../hooks/useWallpaperLibrary';
 
 export function HomePage() {
-  const { wallpapers, featuredWallpaper, favoriteCount } = useWallpaperLibrary();
+  const { wallpapers, featuredWallpaper } = useWallpaperLibrary();
   const [selectedWallpaper, setSelectedWallpaper] = useState(null);
 
   const featured = featuredWallpaper || wallpapers[0] || null;
 
   return (
     <div className="pb-10 md:pb-16">
-      <Hero wallpaper={featured} favoritesCount={favoriteCount} />
+      <Hero wallpaper={featured} />
 
       <WallpaperGrid
         wallpapers={wallpapers}

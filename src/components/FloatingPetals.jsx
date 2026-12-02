@@ -7,7 +7,7 @@ const petals = Array.from({ length: 16 }, (_, index) => ({
 
 export function FloatingPetals() {
   return (
-    <div className="pointer-events-none absolute inset-0 overflow-hidden">
+    <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
       {petals.map((petal) => (
         <span
           key={petal.id}
