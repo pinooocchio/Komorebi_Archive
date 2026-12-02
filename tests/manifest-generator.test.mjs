@@ -1,9 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, mkdir, rm, writeFile } from 'node:fs/promises';
+import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { WALLPAPER_PUBLIC_ROOT } from '../shared/wallpaper-constants.js';
 import { generateManifestData } from '../scripts/lib/manifest-generator.mjs';
+
+const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 test('generateManifestData skips non-images, sorts deterministically, and avoids ID collisions', async () => {
   const tempRoot = await mkdtemp(path.join(os.tmpdir(), 'komorebi-manifest-'));
@@ -64,4 +68,16 @@ test('generateManifestData falls back to featuring first item when no hero exist
   } finally {
     await rm(tempRoot, { recursive: true, force: true });
   }
+});
+
+test('committed wallpaper-manifest.json matches public/wallpapers with unique IDs', async () => {
+  const publicDir = path.join(projectRoot, 'public');
+  const wallpapersDir = path.join(publicDir, WALLPAPER_PUBLIC_ROOT);
+  const manifestPath = path.join(projectRoot, 'src', 'data', 'wallpaper-manifest.json');
+
+  const expected = await generateManifestData({ publicDir, wallpapersDir });
+  const actual = JSON.parse(await readFile(manifestPath, 'utf8'));
+
+  assert.deepEqual(actual, expected);
+  assert.equal(new Set(actual.map((item) => item.id)).size, actual.length);
 });
