@@ -1,0 +1,314 @@
+[
+  {
+    "id": "wallpapers/hero/hero.png",
+    "fileName": "hero.png",
+    "title": "Hero",
+    "src": "wallpapers/hero/hero.png",
+    "alt": "Hero",
+    "featured": true
+  },
+  {
+    "id": "wallpapers/sakura/00001.jpg",
+    "fileName": "00001.jpg",
+    "title": "00001",
+    "src": "wallpapers/sakura/00001.jpg",
+    "alt": "00001",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/00004 (1).jpg",
+    "fileName": "00004 (1).jpg",
+    "title": "00004 (1)",
+    "src": "wallpapers/sakura/00004 (1).jpg",
+    "alt": "00004 (1)",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/00005.png",
+    "fileName": "00005.png",
+    "title": "00005",
+    "src": "wallpapers/sakura/00005.png",
+    "alt": "00005",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/00008.jpg",
+    "fileName": "00008.jpg",
+    "title": "00008",
+    "src": "wallpapers/sakura/00008.jpg",
+    "alt": "00008",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/00010.jpg",
+    "fileName": "00010.jpg",
+    "title": "00010",
+    "src": "wallpapers/sakura/00010.jpg",
+    "alt": "00010",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/00019.png",
+    "fileName": "00019.png",
+    "title": "00019",
+    "src": "wallpapers/sakura/00019.png",
+    "alt": "00019",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/00024.jpg",
+    "fileName": "00024.jpg",
+    "title": "00024",
+    "src": "wallpapers/sakura/00024.jpg",
+    "alt": "00024",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/00027.jpg",
+    "fileName": "00027.jpg",
+    "title": "00027",
+    "src": "wallpapers/sakura/00027.jpg",
+    "alt": "00027",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/00035.jpg",
+    "fileName": "00035.jpg",
+    "title": "00035",
+    "src": "wallpapers/sakura/00035.jpg",
+    "alt": "00035",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/00035.png",
+    "fileName": "00035.png",
+    "title": "00035",
+    "src": "wallpapers/sakura/00035.png",
+    "alt": "00035",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/00038.png",
+    "fileName": "00038.png",
+    "title": "00038",
+    "src": "wallpapers/sakura/00038.png",
+    "alt": "00038",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/00041.jpg",
+    "fileName": "00041.jpg",
+    "title": "00041",
+    "src": "wallpapers/sakura/00041.jpg",
+    "alt": "00041",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/00046.jpg",
+    "fileName": "00046.jpg",
+    "title": "00046",
+    "src": "wallpapers/sakura/00046.jpg",
+    "alt": "00046",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/00049.jpg",
+    "fileName": "00049.jpg",
+    "title": "00049",
+    "src": "wallpapers/sakura/00049.jpg",
+    "alt": "00049",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/00051.jpg",
+    "fileName": "00051.jpg",
+    "title": "00051",
+    "src": "wallpapers/sakura/00051.jpg",
+    "alt": "00051",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/00065.jpg",
+    "fileName": "00065.jpg",
+    "title": "00065",
+    "src": "wallpapers/sakura/00065.jpg",
+    "alt": "00065",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/00110.jpg",
+    "fileName": "00110.jpg",
+    "title": "00110",
+    "src": "wallpapers/sakura/00110.jpg",
+    "alt": "00110",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/birdandcat.jpg",
+    "fileName": "birdandcat.jpg",
+    "title": "Birdandcat",
+    "src": "wallpapers/sakura/birdandcat.jpg",
+    "alt": "Birdandcat",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/dark-itachi-crow-macos-wallpaper-36522.jpg",
+    "fileName": "dark-itachi-crow-macos-wallpaper-36522.jpg",
+    "title": "Dark Itachi Crow Macos Wallpaper 36522",
+    "src": "wallpapers/sakura/dark-itachi-crow-macos-wallpaper-36522.jpg",
+    "alt": "Dark Itachi Crow Macos Wallpaper 36522",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/deku.jpg",
+    "fileName": "deku.jpg",
+    "title": "Deku",
+    "src": "wallpapers/sakura/deku.jpg",
+    "alt": "Deku",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/enchanted-forest-path-macos-wallpaper-38722.jpg",
+    "fileName": "enchanted-forest-path-macos-wallpaper-38722.jpg",
+    "title": "Enchanted Forest Path Macos Wallpaper 38722",
+    "src": "wallpapers/sakura/enchanted-forest-path-macos-wallpaper-38722.jpg",
+    "alt": "Enchanted Forest Path Macos Wallpaper 38722",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/eyes.jpg",
+    "fileName": "eyes.jpg",
+    "title": "Eyes",
+    "src": "wallpapers/sakura/eyes.jpg",
+    "alt": "Eyes",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/file_00000000bfe871fda8da5351a3cacf1d_1769323092778.png",
+    "fileName": "file_00000000bfe871fda8da5351a3cacf1d_1769323092778.png",
+    "title": "File 00000000bfe871fda8da5351a3cacf1d 1769323092778",
+    "src": "wallpapers/sakura/file_00000000bfe871fda8da5351a3cacf1d_1769323092778.png",
+    "alt": "File 00000000bfe871fda8da5351a3cacf1d 1769323092778",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/great-wave-fuji-macos-wallpaper-36553.jpg",
+    "fileName": "great-wave-fuji-macos-wallpaper-36553.jpg",
+    "title": "Great Wave Fuji Macos Wallpaper 36553",
+    "src": "wallpapers/sakura/great-wave-fuji-macos-wallpaper-36553.jpg",
+    "alt": "Great Wave Fuji Macos Wallpaper 36553",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/gritty-toji-macbook-wallpaper-36597.jpg",
+    "fileName": "gritty-toji-macbook-wallpaper-36597.jpg",
+    "title": "Gritty Toji Macbook Wallpaper 36597",
+    "src": "wallpapers/sakura/gritty-toji-macbook-wallpaper-36597.jpg",
+    "alt": "Gritty Toji Macbook Wallpaper 36597",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/lone-samurai-moonlit-macos-wallpaper-36482.jpg",
+    "fileName": "lone-samurai-moonlit-macos-wallpaper-36482.jpg",
+    "title": "Lone Samurai Moonlit Macos Wallpaper 36482",
+    "src": "wallpapers/sakura/lone-samurai-moonlit-macos-wallpaper-36482.jpg",
+    "alt": "Lone Samurai Moonlit Macos Wallpaper 36482",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/rain_dark_1.png",
+    "fileName": "rain_dark_1.png",
+    "title": "Rain Dark 1",
+    "src": "wallpapers/sakura/rain_dark_1.png",
+    "alt": "Rain Dark 1",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/sakura-fuji-serenity-wallpaper-41147.jpg",
+    "fileName": "sakura-fuji-serenity-wallpaper-41147.jpg",
+    "title": "Sakura Fuji Serenity Wallpaper 41147",
+    "src": "wallpapers/sakura/sakura-fuji-serenity-wallpaper-41147.jpg",
+    "alt": "Sakura Fuji Serenity Wallpaper 41147",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/shigeo-kageyama-3840x2160-16137.jpg",
+    "fileName": "shigeo-kageyama-3840x2160-16137.jpg",
+    "title": "Shigeo Kageyama 3840x2160 16137",
+    "src": "wallpapers/sakura/shigeo-kageyama-3840x2160-16137.jpg",
+    "alt": "Shigeo Kageyama 3840x2160 16137",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/sword_girl_with_blue_eyes.png",
+    "fileName": "sword_girl_with_blue_eyes.png",
+    "title": "Sword Girl With Blue Eyes",
+    "src": "wallpapers/sakura/sword_girl_with_blue_eyes.png",
+    "alt": "Sword Girl With Blue Eyes",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/tokyo_streets.jpg",
+    "fileName": "tokyo_streets.jpg",
+    "title": "Tokyo Streets",
+    "src": "wallpapers/sakura/tokyo_streets.jpg",
+    "alt": "Tokyo Streets",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/triumphant-nagi-macbook-wallpaper-41136.jpg",
+    "fileName": "triumphant-nagi-macbook-wallpaper-41136.jpg",
+    "title": "Triumphant Nagi Macbook Wallpaper 41136",
+    "src": "wallpapers/sakura/triumphant-nagi-macbook-wallpaper-41136.jpg",
+    "alt": "Triumphant Nagi Macbook Wallpaper 41136",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/wallhaven-9dpdj1.png",
+    "fileName": "wallhaven-9dpdj1.png",
+    "title": "Wallhaven 9dpdj1",
+    "src": "wallpapers/sakura/wallhaven-9dpdj1.png",
+    "alt": "Wallhaven 9dpdj1",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/wallhaven-e8xzrk.png",
+    "fileName": "wallhaven-e8xzrk.png",
+    "title": "Wallhaven E8xzrk",
+    "src": "wallpapers/sakura/wallhaven-e8xzrk.png",
+    "alt": "Wallhaven E8xzrk",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/wallhaven-gwzqjl.png",
+    "fileName": "wallhaven-gwzqjl.png",
+    "title": "Wallhaven Gwzqjl",
+    "src": "wallpapers/sakura/wallhaven-gwzqjl.png",
+    "alt": "Wallhaven Gwzqjl",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/wallhaven-zpx3xw.png",
+    "fileName": "wallhaven-zpx3xw.png",
+    "title": "Wallhaven Zpx3xw",
+    "src": "wallpapers/sakura/wallhaven-zpx3xw.png",
+    "alt": "Wallhaven Zpx3xw",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/yessir-supra-got-girl-36322.jpg",
+    "fileName": "yessir-supra-got-girl-36322.jpg",
+    "title": "Yessir Supra Got Girl 36322",
+    "src": "wallpapers/sakura/yessir-supra-got-girl-36322.jpg",
+    "alt": "Yessir Supra Got Girl 36322",
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/yuta-gojo-red-liquid-wallpaper-41060.jpg",
+    "fileName": "yuta-gojo-red-liquid-wallpaper-41060.jpg",
+    "title": "Yuta Gojo Red Liquid Wallpaper 41060",
+    "src": "wallpapers/sakura/yuta-gojo-red-liquid-wallpaper-41060.jpg",
+    "alt": "Yuta Gojo Red Liquid Wallpaper 41060",
+    "featured": false
+  }
+]
