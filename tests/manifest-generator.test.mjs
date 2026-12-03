@@ -61,8 +61,12 @@ test('generateManifestData extracts image dimensions, builds WebP previews, and 
 
     await writeFile(path.join(liveDir, 'rain-loop.mp4'), 'mock-video-bytes');
     await writeFile(path.join(sakuraDir, 'notes.txt'), 'ignore me');
+    await mkdir(path.join(previewsDir, 'sakura'), { recursive: true });
+    await writeFile(path.join(previewsDir, 'sakura', 'stale-old-preview.webp'), 'stale');
 
     const manifest = await generateManifestData({ publicDir, wallpapersDir, previewsDir });
+
+    await assert.rejects(() => access(path.join(previewsDir, 'sakura', 'stale-old-preview.webp')));
 
     assert.equal(manifest.length, 4);
     assert.deepEqual(

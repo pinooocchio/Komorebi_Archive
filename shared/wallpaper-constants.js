@@ -1,7 +1,7 @@
 export const DEFAULT_BASE_PATH = '/Komorebi_Archive/';
 export const WALLPAPER_PUBLIC_ROOT = 'wallpapers';
 export const PREVIEW_PUBLIC_ROOT = 'previews';
-export const HERO_WALLPAPER_PATH = 'wallpapers/hero/hero.png';
+export const HERO_WALLPAPER_PATH = 'wallpapers/hero/kyoto-sakura-pagoda.png';
 export const FAVORITES_STORAGE_KEY = 'komorebi-archive:favorites';
 export const PAGE_SIZE = 24;
 

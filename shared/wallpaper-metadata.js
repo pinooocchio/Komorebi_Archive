@@ -78,7 +78,11 @@ export function formatCollectionLabel(collection = '') {
 
 export function isFeaturedWallpaper(relativePath = '', fileName = '') {
   const normalizedPath = createWallpaperId(relativePath);
-  return normalizedPath === HERO_WALLPAPER_PATH || FEATURED_NAME_PATTERN.test(fileName);
+  return (
+    normalizedPath === HERO_WALLPAPER_PATH ||
+    getCollectionFromPath(normalizedPath) === 'hero' ||
+    FEATURED_NAME_PATTERN.test(fileName)
+  );
 }
 
 export function formatBytes(bytes) {

@@ -59,6 +59,7 @@ export function selectFeaturedWallpaper(wallpapers = [], baseUrl) {
 
   return (
     wallpapers.find((wallpaper) => wallpaper.src === heroSrc) ||
+    wallpapers.find((wallpaper) => wallpaper.collection === 'hero') ||
     wallpapers.find((wallpaper) => wallpaper.featured) ||
     wallpapers.find((wallpaper) => FEATURED_NAME_PATTERN.test(wallpaper.fileName || wallpaper.title || '')) ||
     wallpapers[0] ||
