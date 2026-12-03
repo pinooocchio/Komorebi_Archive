@@ -59,12 +59,11 @@ Komorebi_Archive/
 │   ├── App.jsx                        # Root component rendering HomePage
 │   ├── main.jsx                       # ReactDOM mount point
 │   ├── components/
-│   │   ├── Footer.jsx                 # Site footer with GitHub link
-│   │   ├── Header.jsx                 # Top navigation bar with brand, Saved pill, and GitHub link
-│   │   ├── Hero.jsx                   # Editorial hero banner, live stats, and Featured scene card
+│   │   ├── Footer.jsx                 # Minimal footer with GitHub link
+│   │   ├── Header.jsx                 # Minimal top bar with brand, Saved toggle, and GitHub link
 │   │   ├── Icons.jsx                  # Shared inline SVG icon set
-│   │   ├── LibraryToolbar.jsx         # Collection tabs, `/` search, type tabs, sort & color swatches
-│   │   ├── WallpaperCard.jsx          # 16:10 card with preview, badges, save toggle & swatches
+│   │   ├── LibraryToolbar.jsx         # All/Saved tabs, `/` search, sort, color mood swatches & optional Live filter
+│   │   ├── WallpaperCard.jsx          # 16:10 card with preview, format badge, save toggle & swatches
 │   │   ├── WallpaperGrid.jsx          # 4-col responsive CSS grid, Load More pagination & empty state
 │   │   └── WallpaperModal.jsx         # Uncropped dark dialog (img/video, ←/→, Esc, color filter, download)
 │   ├── data/

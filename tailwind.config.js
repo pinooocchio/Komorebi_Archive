@@ -23,8 +23,9 @@ export default {
         }
       },
       fontFamily: {
-        display: ['Manrope', 'sans-serif'],
-        body: ['Plus Jakarta Sans', 'sans-serif']
+        sans: ['Josefin Sans', 'sans-serif'],
+        display: ['Josefin Sans', 'sans-serif'],
+        body: ['Josefin Sans', 'sans-serif']
       },
       boxShadow: {
         panel: '0 24px 80px rgba(0, 0, 0, 0.34)',

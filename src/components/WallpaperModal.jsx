@@ -110,7 +110,7 @@ export function WallpaperModal({
                   />
                 )
               ) : (
-                <div className="py-20 text-sm text-muted">Preview unavailable</div>
+                <div className="py-20 text-sm text-muted">Unavailable</div>
               )}
 
               {hasPrevious ? (
@@ -154,11 +154,7 @@ export function WallpaperModal({
 
             <div className="flex flex-col justify-between gap-4 border-t border-white/[0.08] px-5 py-4 md:flex-row md:items-center md:px-6 md:py-5">
               <div className="min-w-0">
-                <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-sakura-300">
-                  {wallpaper.kind === 'live' ? 'Live wallpaper' : 'Still wallpaper'} · {wallpaper.collectionLabel}
-                </span>
-
-                <h2 id={titleId} className="mt-1 truncate font-display text-lg font-bold tracking-tight text-paper md:text-xl">
+                <h2 id={titleId} className="truncate text-lg font-bold tracking-tight text-paper md:text-xl">
                   {wallpaper.title}
                 </h2>
 
@@ -178,7 +174,7 @@ export function WallpaperModal({
                               onSelectColor(colorId);
                               onClose();
                             }}
-                            title={`Filter by ${color.label}`}
+                            title={`Filter ${color.label}`}
                             className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04] px-2 py-0.5 text-[10px] font-medium text-paper/90 transition hover:border-sakura-300/45"
                           >
                             <i style={{ backgroundColor: color.hex }} className="h-2 w-2 rounded-full ring-1 ring-white/20" />
@@ -213,7 +209,7 @@ export function WallpaperModal({
                     className="inline-flex items-center justify-center gap-2 rounded-[10px] bg-sakura-300 px-4 py-2.5 text-xs font-bold text-ink transition hover:bg-sakura-200"
                   >
                     <DownloadIcon className="h-3.5 w-3.5" />
-                    <span>Download original</span>
+                    <span>Download</span>
                   </a>
                 ) : (
                   <button

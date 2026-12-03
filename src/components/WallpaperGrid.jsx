@@ -18,11 +18,10 @@ export function WallpaperGrid({
 
   return (
     <div>
-      <div className="flex items-center justify-between py-4 text-[11px] text-muted">
+      <div className="flex items-center justify-between py-3.5 text-xs text-muted">
         <span className="font-medium text-paper/90">
           {totalFilteredCount} {totalFilteredCount === 1 ? 'wallpaper' : 'wallpapers'}
         </span>
-        <span className="hidden sm:inline">Click any card to inspect · Press / to search</span>
       </div>
 
       {visibleItems.length > 0 ? (
@@ -56,16 +55,13 @@ export function WallpaperGrid({
           <div className="mx-auto grid h-12 w-12 place-items-center rounded-2xl border border-white/[0.08] bg-[#1a1724] text-sakura-300">
             <SearchIcon className="h-5 w-5" />
           </div>
-          <h2 className="mt-4 font-display text-xl font-semibold text-paper">No wallpapers found</h2>
-          <p className="mt-1.5 text-sm text-muted">
-            Try adjusting your search query, color mood, or collection filter.
-          </p>
+          <h2 className="mt-4 text-lg font-semibold text-paper">No wallpapers found</h2>
           <button
             type="button"
             onClick={onResetFilters}
-            className="mt-5 rounded-[10px] bg-sakura-300 px-4 py-2.5 text-xs font-bold text-ink transition hover:bg-sakura-200"
+            className="mt-4 rounded-[10px] bg-sakura-300 px-4 py-2 text-xs font-bold text-ink transition hover:bg-sakura-200"
           >
-            Reset filters
+            Reset
           </button>
         </div>
       )}

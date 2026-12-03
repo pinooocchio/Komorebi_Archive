@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { WALLPAPER_COLOR_MAP } from '../../shared/wallpaper-constants.js';
 import { formatBytes } from '../../shared/wallpaper-metadata.js';
-import { HeartIcon, PlayBadgeIcon, StillBadgeIcon } from './Icons';
+import { HeartIcon, PlayBadgeIcon } from './Icons';
 
 export function WallpaperCard({ wallpaper, isFavorite, onOpen, onToggleFavorite }) {
   const [imageSrc, setImageSrc] = useState(wallpaper.previewSrc || wallpaper.src || '');
@@ -46,41 +46,33 @@ export function WallpaperCard({ wallpaper, isFavorite, onOpen, onToggleFavorite 
             />
           ) : (
             <div className="grid h-full w-full place-items-center bg-[#191624] text-xs font-medium text-muted">
-              {wallpaper.format || 'SCENE'}
+              {wallpaper.format || 'IMG'}
             </div>
           )}
 
           <div className="pointer-events-none absolute inset-x-0 bottom-0 top-[45%] bg-gradient-to-t from-[#09080e]/65 to-transparent" />
 
-          <span
-            className={`absolute left-2.5 top-2.5 z-10 inline-flex items-center gap-1 rounded-[7px] px-2 py-1 text-[9px] font-semibold uppercase tracking-wider backdrop-blur-md ${
-              wallpaper.kind === 'live'
-                ? 'bg-[#2a1926]/85 text-sakura-300 ring-1 ring-sakura-300/30'
-                : 'bg-[#0c0b11]/75 text-[#efeaf5]'
-            }`}
-          >
-            {wallpaper.kind === 'live' ? (
+          {wallpaper.kind === 'live' ? (
+            <span className="absolute left-2.5 top-2.5 z-10 inline-flex items-center gap-1 rounded-[7px] bg-[#2a1926]/85 px-2 py-1 text-[9px] font-semibold uppercase tracking-wider text-sakura-300 ring-1 ring-sakura-300/30 backdrop-blur-md">
               <PlayBadgeIcon className="h-2.5 w-2.5" />
-            ) : (
-              <StillBadgeIcon className="h-2.5 w-2.5" />
-            )}
-            <span>{wallpaper.kind === 'live' ? 'Live' : 'Still'}</span>
-          </span>
+              <span>Live</span>
+            </span>
+          ) : null}
 
           {wallpaper.format ? (
-            <span className="absolute right-2.5 top-2.5 z-10 rounded-[7px] bg-[#0c0b11]/75 px-2 py-1 text-[9px] font-semibold uppercase tracking-wider text-[#efeaf5] backdrop-blur-md">
+            <span className="absolute right-2.5 top-2.5 z-10 rounded-[7px] bg-[#0c0b11]/70 px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wider text-[#efeaf5] backdrop-blur-md">
               {wallpaper.format}
             </span>
           ) : null}
         </div>
 
         <div className="px-3 pb-3.5 pt-3">
-          <h2 className="truncate pr-9 text-xs font-semibold text-paper" title={wallpaper.title}>
+          <h2 className="truncate pr-9 text-[13px] font-semibold text-paper" title={wallpaper.title}>
             {wallpaper.title}
           </h2>
 
-          <div className="mt-2.5 flex items-center justify-between gap-2 text-[10px] text-muted">
-            <span className="truncate">{metaParts.join(' · ') || wallpaper.collectionLabel}</span>
+          <div className="mt-2 flex items-center justify-between gap-2 text-[11px] text-muted">
+            <span className="truncate">{metaParts.join(' · ')}</span>
 
             {wallpaper.colors?.length > 0 ? (
               <span className="flex shrink-0 items-center gap-1" aria-label={`Colors: ${wallpaper.colors.join(', ')}`}>

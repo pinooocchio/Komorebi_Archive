@@ -13,11 +13,11 @@ html {
 body {
   margin: 0;
   min-width: 320px;
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: 'Josefin Sans', sans-serif;
   background-color: #0d0c12;
   background-image:
-    radial-gradient(ellipse 46rem 28rem at 78% 4%, rgba(235, 146, 184, 0.14), transparent 70%),
-    radial-gradient(ellipse 36rem 22rem at 14% 12%, rgba(164, 134, 232, 0.08), transparent 72%);
+    radial-gradient(ellipse 46rem 28rem at 78% 4%, rgba(235, 146, 184, 0.12), transparent 70%),
+    radial-gradient(ellipse 36rem 22rem at 14% 12%, rgba(164, 134, 232, 0.07), transparent 72%);
   background-repeat: no-repeat;
   color: #f7f3f8;
 }

@@ -5,22 +5,20 @@ export function Header({ favoriteCount = 0, activeCollection = 'all', onSelectSa
 
   return (
     <header className="border-b border-white/[0.08] bg-[#0d0c12]/80 backdrop-blur-md">
-      <div className="mx-auto flex h-[72px] w-[min(1200px,calc(100%-2rem))] items-center justify-between gap-4">
-        <a href="#top" className="flex items-center gap-2.5 font-display text-[15px] font-bold tracking-tight text-paper">
+      <div className="mx-auto flex h-[64px] w-[min(1200px,calc(100%-2rem))] items-center justify-between gap-4">
+        <a href="#top" className="flex items-center gap-2.5 text-[16px] font-semibold tracking-wide text-paper">
           <span className="grid h-7 w-7 place-items-center rounded-[9px] bg-[#261c26] text-sakura-300 ring-1 ring-sakura-300/20">
             <BlossomIcon className="h-3.5 w-3.5" />
           </span>
-          <span>
-            Komorebi <span className="font-medium text-muted">/ archive</span>
-          </span>
+          <span>Komorebi</span>
         </a>
 
-        <div className="flex items-center gap-3 sm:gap-4">
+        <div className="flex items-center gap-3">
           <button
             type="button"
             onClick={onSelectSaved}
             aria-pressed={isSavedActive}
-            className={`inline-flex items-center gap-2 rounded-[10px] border px-3 py-2 text-xs font-semibold transition ${
+            className={`inline-flex items-center gap-2 rounded-[10px] border px-3 py-1.5 text-xs font-semibold transition ${
               isSavedActive
                 ? 'border-sakura-300 bg-sakura-300 text-ink'
                 : 'border-sakura-300/25 bg-[#211924] text-sakura-200 hover:border-sakura-300/50 hover:bg-[#2a202d]'
@@ -41,10 +39,10 @@ export function Header({ favoriteCount = 0, activeCollection = 'all', onSelectSa
             href="https://github.com/pinooocchio/Komorebi_Archive"
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-1.5 text-xs font-medium text-sakura-200/90 transition hover:text-sakura-300"
+            aria-label="View on GitHub"
+            className="inline-flex items-center gap-1 text-xs font-medium text-sakura-200/90 transition hover:text-sakura-300"
           >
-            <span className="hidden sm:inline">View on GitHub</span>
-            <span className="sm:hidden">GitHub</span>
+            <span>GitHub</span>
             <ArrowUpRightIcon className="h-3.5 w-3.5" />
           </a>
         </div>
