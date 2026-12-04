@@ -22,6 +22,28 @@
     "featured": true
   },
   {
+    "id": "wallpapers/sakura/alpenglow-peaks-sunset.jpg",
+    "fileName": "alpenglow-peaks-sunset.jpg",
+    "title": "Alpenglow Peaks Sunset",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/alpenglow-peaks-sunset.jpg",
+    "preview": "previews/sakura/alpenglow-peaks-sunset.jpg.webp",
+    "alt": "Alpenglow Peaks Sunset",
+    "resolution": "6744×4498",
+    "width": 6744,
+    "height": 4498,
+    "fps": null,
+    "bytes": 1748576,
+    "colors": [
+      "black",
+      "orange",
+      "blue"
+    ],
+    "featured": false
+  },
+  {
     "id": "wallpapers/sakura/alpine-cabin-pastel-clouds.jpg",
     "fileName": "alpine-cabin-pastel-clouds.jpg",
     "title": "Alpine Cabin Pastel Clouds",
@@ -39,6 +61,28 @@
     "colors": [
       "black",
       "white"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/alpine-church-snowy-peak.jpg",
+    "fileName": "alpine-church-snowy-peak.jpg",
+    "title": "Alpine Church Snowy Peak",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/alpine-church-snowy-peak.jpg",
+    "preview": "previews/sakura/alpine-church-snowy-peak.jpg.webp",
+    "alt": "Alpine Church Snowy Peak",
+    "resolution": "3840×1280",
+    "width": 3840,
+    "height": 1280,
+    "fps": null,
+    "bytes": 1289618,
+    "colors": [
+      "blue",
+      "white",
+      "green"
     ],
     "featured": false
   },
@@ -85,6 +129,193 @@
     "featured": false
   },
   {
+    "id": "wallpapers/sakura/amber-lake-sunset-pines.jpg",
+    "fileName": "amber-lake-sunset-pines.jpg",
+    "title": "Amber Lake Sunset Pines",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/amber-lake-sunset-pines.jpg",
+    "preview": "previews/sakura/amber-lake-sunset-pines.jpg.webp",
+    "alt": "Amber Lake Sunset Pines",
+    "resolution": "5460×3072",
+    "width": 5460,
+    "height": 3072,
+    "fps": null,
+    "bytes": 537631,
+    "colors": [
+      "red",
+      "pink",
+      "purple"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/arch-chan-night-city.png",
+    "fileName": "arch-chan-night-city.png",
+    "title": "Arch Chan Night City",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/arch-chan-night-city.png",
+    "preview": "previews/sakura/arch-chan-night-city.png.webp",
+    "alt": "Arch Chan Night City",
+    "resolution": "4096×2289",
+    "width": 4096,
+    "height": 2289,
+    "fps": null,
+    "bytes": 1843890,
+    "colors": [
+      "blue",
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/arch-linux-minimal-emblem.gif",
+    "fileName": "arch-linux-minimal-emblem.gif",
+    "title": "Arch Linux Minimal Emblem",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "GIF",
+    "src": "wallpapers/sakura/arch-linux-minimal-emblem.gif",
+    "preview": "previews/sakura/arch-linux-minimal-emblem.gif.webp",
+    "alt": "Arch Linux Minimal Emblem",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 153011,
+    "colors": [
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/autumn-barns-golden-trees.jpg",
+    "fileName": "autumn-barns-golden-trees.jpg",
+    "title": "Autumn Barns Golden Trees",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/autumn-barns-golden-trees.jpg",
+    "preview": "previews/sakura/autumn-barns-golden-trees.jpg.webp",
+    "alt": "Autumn Barns Golden Trees",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 1633707,
+    "colors": [
+      "orange"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/autumn-forest-white-stag.jpg",
+    "fileName": "autumn-forest-white-stag.jpg",
+    "title": "Autumn Forest White Stag",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/autumn-forest-white-stag.jpg",
+    "preview": "previews/sakura/autumn-forest-white-stag.jpg.webp",
+    "alt": "Autumn Forest White Stag",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 1977827,
+    "colors": [
+      "blue"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/autumn-mountain-valley-ryokan.jpg",
+    "fileName": "autumn-mountain-valley-ryokan.jpg",
+    "title": "Autumn Mountain Valley Ryokan",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/autumn-mountain-valley-ryokan.jpg",
+    "preview": "previews/sakura/autumn-mountain-valley-ryokan.jpg.webp",
+    "alt": "Autumn Mountain Valley Ryokan",
+    "resolution": "6144×3456",
+    "width": 6144,
+    "height": 3456,
+    "fps": null,
+    "bytes": 16644736,
+    "colors": [
+      "orange",
+      "black",
+      "yellow"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/balcony-curtains-dusk-city.png",
+    "fileName": "balcony-curtains-dusk-city.png",
+    "title": "Balcony Curtains Dusk City",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/balcony-curtains-dusk-city.png",
+    "preview": "previews/sakura/balcony-curtains-dusk-city.png.webp",
+    "alt": "Balcony Curtains Dusk City",
+    "resolution": "7680×4320",
+    "width": 7680,
+    "height": 4320,
+    "fps": null,
+    "bytes": 10850478,
+    "colors": [
+      "black",
+      "blue"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/black-hole-ring-asteroids.png",
+    "fileName": "black-hole-ring-asteroids.png",
+    "title": "Black Hole Ring Asteroids",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/black-hole-ring-asteroids.png",
+    "preview": "previews/sakura/black-hole-ring-asteroids.png.webp",
+    "alt": "Black Hole Ring Asteroids",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 1757909,
+    "colors": [
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/blue-dusk-city-horizon.jpg",
+    "fileName": "blue-dusk-city-horizon.jpg",
+    "title": "Blue Dusk City Horizon",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/blue-dusk-city-horizon.jpg",
+    "preview": "previews/sakura/blue-dusk-city-horizon.jpg.webp",
+    "alt": "Blue Dusk City Horizon",
+    "resolution": "2568×1280",
+    "width": 2568,
+    "height": 1280,
+    "fps": null,
+    "bytes": 980454,
+    "colors": [
+      "blue",
+      "black"
+    ],
+    "featured": false
+  },
+  {
     "id": "wallpapers/sakura/bridge-walk-with-cats.jpg",
     "fileName": "bridge-walk-with-cats.jpg",
     "title": "Bridge Walk With Cats",
@@ -126,6 +357,179 @@
     "featured": false
   },
   {
+    "id": "wallpapers/sakura/chill-cat-pond-coffee.jpg",
+    "fileName": "chill-cat-pond-coffee.jpg",
+    "title": "Chill Cat Pond Coffee",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/chill-cat-pond-coffee.jpg",
+    "preview": "previews/sakura/chill-cat-pond-coffee.jpg.webp",
+    "alt": "Chill Cat Pond Coffee",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 997987,
+    "colors": [
+      "blue",
+      "white"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/cliffside-white-citadel-clouds.jpg",
+    "fileName": "cliffside-white-citadel-clouds.jpg",
+    "title": "Cliffside White Citadel Clouds",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/cliffside-white-citadel-clouds.jpg",
+    "preview": "previews/sakura/cliffside-white-citadel-clouds.jpg.webp",
+    "alt": "Cliffside White Citadel Clouds",
+    "resolution": "4000×1587",
+    "width": 4000,
+    "height": 1587,
+    "fps": null,
+    "bytes": 1295036,
+    "colors": [
+      "white",
+      "green",
+      "blue"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/coastal-ivy-corner-house.jpg",
+    "fileName": "coastal-ivy-corner-house.jpg",
+    "title": "Coastal Ivy Corner House",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/coastal-ivy-corner-house.jpg",
+    "preview": "previews/sakura/coastal-ivy-corner-house.jpg.webp",
+    "alt": "Coastal Ivy Corner House",
+    "resolution": "2048×1746",
+    "width": 2048,
+    "height": 1746,
+    "fps": null,
+    "bytes": 686814,
+    "colors": [
+      "blue",
+      "black",
+      "green"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/crashed-starfighter-moon-meadow.png",
+    "fileName": "crashed-starfighter-moon-meadow.png",
+    "title": "Crashed Starfighter Moon Meadow",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/crashed-starfighter-moon-meadow.png",
+    "preview": "previews/sakura/crashed-starfighter-moon-meadow.png.webp",
+    "alt": "Crashed Starfighter Moon Meadow",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 14326086,
+    "colors": [
+      "blue",
+      "black",
+      "white"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/crescent-alpine-lake-sunrise.png",
+    "fileName": "crescent-alpine-lake-sunrise.png",
+    "title": "Crescent Alpine Lake Sunrise",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/crescent-alpine-lake-sunrise.png",
+    "preview": "previews/sakura/crescent-alpine-lake-sunrise.png.webp",
+    "alt": "Crescent Alpine Lake Sunrise",
+    "resolution": "6855×3920",
+    "width": 6855,
+    "height": 3920,
+    "fps": null,
+    "bytes": 23182599,
+    "colors": [
+      "blue",
+      "pink",
+      "orange"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/crescent-compass-obsidian-emblem.jpeg",
+    "fileName": "crescent-compass-obsidian-emblem.jpeg",
+    "title": "Crescent Compass Obsidian Emblem",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPEG",
+    "src": "wallpapers/sakura/crescent-compass-obsidian-emblem.jpeg",
+    "preview": "previews/sakura/crescent-compass-obsidian-emblem.jpeg.webp",
+    "alt": "Crescent Compass Obsidian Emblem",
+    "resolution": "1376×768",
+    "width": 1376,
+    "height": 768,
+    "fps": null,
+    "bytes": 256138,
+    "colors": [
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/crimson-mountain-waterfall.jpg",
+    "fileName": "crimson-mountain-waterfall.jpg",
+    "title": "Crimson Mountain Waterfall",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/crimson-mountain-waterfall.jpg",
+    "preview": "previews/sakura/crimson-mountain-waterfall.jpg.webp",
+    "alt": "Crimson Mountain Waterfall",
+    "resolution": "5464×3072",
+    "width": 5464,
+    "height": 3072,
+    "fps": null,
+    "bytes": 537521,
+    "colors": [
+      "pink",
+      "blue",
+      "purple"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/cyberpunk-neon-bedroom.png",
+    "fileName": "cyberpunk-neon-bedroom.png",
+    "title": "Cyberpunk Neon Bedroom",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/cyberpunk-neon-bedroom.png",
+    "preview": "previews/sakura/cyberpunk-neon-bedroom.png.webp",
+    "alt": "Cyberpunk Neon Bedroom",
+    "resolution": "3904×2240",
+    "width": 3904,
+    "height": 2240,
+    "fps": null,
+    "bytes": 5869317,
+    "colors": [
+      "black",
+      "blue",
+      "pink"
+    ],
+    "featured": false
+  },
+  {
     "id": "wallpapers/sakura/cyberpunk-neon-street-coupe.png",
     "fileName": "cyberpunk-neon-street-coupe.png",
     "title": "Cyberpunk Neon Street Coupe",
@@ -142,6 +546,149 @@
     "bytes": 13555567,
     "colors": [
       "blue",
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/dark-souls-bonfire-knight.jpg",
+    "fileName": "dark-souls-bonfire-knight.jpg",
+    "title": "Dark Souls Bonfire Knight",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/dark-souls-bonfire-knight.jpg",
+    "preview": "previews/sakura/dark-souls-bonfire-knight.jpg.webp",
+    "alt": "Dark Souls Bonfire Knight",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 2140054,
+    "colors": [
+      "black",
+      "orange"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/dark-storm-ruins-battlefield.png",
+    "fileName": "dark-storm-ruins-battlefield.png",
+    "title": "Dark Storm Ruins Battlefield",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/dark-storm-ruins-battlefield.png",
+    "preview": "previews/sakura/dark-storm-ruins-battlefield.png.webp",
+    "alt": "Dark Storm Ruins Battlefield",
+    "resolution": "1920×1080",
+    "width": 1920,
+    "height": 1080,
+    "fps": null,
+    "bytes": 4148433,
+    "colors": [
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/darth-vader-crimson-saber.png",
+    "fileName": "darth-vader-crimson-saber.png",
+    "title": "Darth Vader Crimson Saber",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/darth-vader-crimson-saber.png",
+    "preview": "previews/sakura/darth-vader-crimson-saber.png.webp",
+    "alt": "Darth Vader Crimson Saber",
+    "resolution": "2752×1536",
+    "width": 2752,
+    "height": 1536,
+    "fps": null,
+    "bytes": 5385792,
+    "colors": [
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/desert-kitten-paw-reach.png",
+    "fileName": "desert-kitten-paw-reach.png",
+    "title": "Desert Kitten Paw Reach",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/desert-kitten-paw-reach.png",
+    "preview": "previews/sakura/desert-kitten-paw-reach.png.webp",
+    "alt": "Desert Kitten Paw Reach",
+    "resolution": "1920×1080",
+    "width": 1920,
+    "height": 1080,
+    "fps": null,
+    "bytes": 3184902,
+    "colors": [
+      "orange"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/dusk-yield-sign-hilltop-cat.png",
+    "fileName": "dusk-yield-sign-hilltop-cat.png",
+    "title": "Dusk Yield Sign Hilltop Cat",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/dusk-yield-sign-hilltop-cat.png",
+    "preview": "previews/sakura/dusk-yield-sign-hilltop-cat.png.webp",
+    "alt": "Dusk Yield Sign Hilltop Cat",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 18134129,
+    "colors": [
+      "blue"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/emerald-rice-fields-clouds.jpg",
+    "fileName": "emerald-rice-fields-clouds.jpg",
+    "title": "Emerald Rice Fields Clouds",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/emerald-rice-fields-clouds.jpg",
+    "preview": "previews/sakura/emerald-rice-fields-clouds.jpg.webp",
+    "alt": "Emerald Rice Fields Clouds",
+    "resolution": "4096×2730",
+    "width": 4096,
+    "height": 2730,
+    "fps": null,
+    "bytes": 1049360,
+    "colors": [
+      "blue",
+      "green"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/evangelion-unit-01-berserk.jpg",
+    "fileName": "evangelion-unit-01-berserk.jpg",
+    "title": "Evangelion Unit 01 Berserk",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/evangelion-unit-01-berserk.jpg",
+    "preview": "previews/sakura/evangelion-unit-01-berserk.jpg.webp",
+    "alt": "Evangelion Unit 01 Berserk",
+    "resolution": "1920×1080",
+    "width": 1920,
+    "height": 1080,
+    "fps": null,
+    "bytes": 2543730,
+    "colors": [
+      "red",
       "black"
     ],
     "featured": false
@@ -167,6 +714,27 @@
     "featured": false
   },
   {
+    "id": "wallpapers/sakura/fireflies-meadow-twilight.png",
+    "fileName": "fireflies-meadow-twilight.png",
+    "title": "Fireflies Meadow Twilight",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/fireflies-meadow-twilight.png",
+    "preview": "previews/sakura/fireflies-meadow-twilight.png.webp",
+    "alt": "Fireflies Meadow Twilight",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 15551777,
+    "colors": [
+      "blue",
+      "black"
+    ],
+    "featured": false
+  },
+  {
     "id": "wallpapers/sakura/flooded-classroom-sunset.jpg",
     "fileName": "flooded-classroom-sunset.jpg",
     "title": "Flooded Classroom Sunset",
@@ -183,6 +751,49 @@
     "bytes": 261159,
     "colors": [
       "blue"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/flooded-tiled-corridor-sky.png",
+    "fileName": "flooded-tiled-corridor-sky.png",
+    "title": "Flooded Tiled Corridor Sky",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/flooded-tiled-corridor-sky.png",
+    "preview": "previews/sakura/flooded-tiled-corridor-sky.png.webp",
+    "alt": "Flooded Tiled Corridor Sky",
+    "resolution": "3440×1445",
+    "width": 3440,
+    "height": 1445,
+    "fps": null,
+    "bytes": 8001984,
+    "colors": [
+      "blue",
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/flying-spaghetti-monster-night.png",
+    "fileName": "flying-spaghetti-monster-night.png",
+    "title": "Flying Spaghetti Monster Night",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/flying-spaghetti-monster-night.png",
+    "preview": "previews/sakura/flying-spaghetti-monster-night.png.webp",
+    "alt": "Flying Spaghetti Monster Night",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 6676045,
+    "colors": [
+      "black",
+      "blue",
+      "purple"
     ],
     "featured": false
   },
@@ -228,6 +839,69 @@
     "featured": false
   },
   {
+    "id": "wallpapers/sakura/glowing-spirit-stag-forest.jpg",
+    "fileName": "glowing-spirit-stag-forest.jpg",
+    "title": "Glowing Spirit Stag Forest",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/glowing-spirit-stag-forest.jpg",
+    "preview": "previews/sakura/glowing-spirit-stag-forest.jpg.webp",
+    "alt": "Glowing Spirit Stag Forest",
+    "resolution": "3636×2045",
+    "width": 3636,
+    "height": 2045,
+    "fps": null,
+    "bytes": 819347,
+    "colors": [
+      "blue",
+      "purple"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/golden-cumulus-harbor-fleet.jpg",
+    "fileName": "golden-cumulus-harbor-fleet.jpg",
+    "title": "Golden Cumulus Harbor Fleet",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/golden-cumulus-harbor-fleet.jpg",
+    "preview": "previews/sakura/golden-cumulus-harbor-fleet.jpg.webp",
+    "alt": "Golden Cumulus Harbor Fleet",
+    "resolution": "3000×1688",
+    "width": 3000,
+    "height": 1688,
+    "fps": null,
+    "bytes": 1094952,
+    "colors": [
+      "blue",
+      "orange"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/great-wave-miku-ukiyo.png",
+    "fileName": "great-wave-miku-ukiyo.png",
+    "title": "Great Wave Miku Ukiyo",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/great-wave-miku-ukiyo.png",
+    "preview": "previews/sakura/great-wave-miku-ukiyo.png.webp",
+    "alt": "Great Wave Miku Ukiyo",
+    "resolution": "3458×1920",
+    "width": 3458,
+    "height": 1920,
+    "fps": null,
+    "bytes": 14240858,
+    "colors": [
+      "blue",
+      "white"
+    ],
+    "featured": false
+  },
+  {
     "id": "wallpapers/sakura/great-wave-mount-fuji.jpg",
     "fileName": "great-wave-mount-fuji.jpg",
     "title": "Great Wave Mount Fuji",
@@ -245,6 +919,154 @@
     "colors": [
       "black",
       "white"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/green-valley-summer-clouds.jpg",
+    "fileName": "green-valley-summer-clouds.jpg",
+    "title": "Green Valley Summer Clouds",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/green-valley-summer-clouds.jpg",
+    "preview": "previews/sakura/green-valley-summer-clouds.jpg.webp",
+    "alt": "Green Valley Summer Clouds",
+    "resolution": "5040×2160",
+    "width": 5040,
+    "height": 2160,
+    "fps": null,
+    "bytes": 1523469,
+    "colors": [
+      "blue",
+      "white",
+      "green"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/highland-meadow-goats-peaks.jpg",
+    "fileName": "highland-meadow-goats-peaks.jpg",
+    "title": "Highland Meadow Goats Peaks",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/highland-meadow-goats-peaks.jpg",
+    "preview": "previews/sakura/highland-meadow-goats-peaks.jpg.webp",
+    "alt": "Highland Meadow Goats Peaks",
+    "resolution": "1920×1080",
+    "width": 1920,
+    "height": 1080,
+    "fps": null,
+    "bytes": 518890,
+    "colors": [
+      "blue",
+      "black",
+      "yellow"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/hillside-stairs-torii-clouds.jpg",
+    "fileName": "hillside-stairs-torii-clouds.jpg",
+    "title": "Hillside Stairs Torii Clouds",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/hillside-stairs-torii-clouds.jpg",
+    "preview": "previews/sakura/hillside-stairs-torii-clouds.jpg.webp",
+    "alt": "Hillside Stairs Torii Clouds",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 3355956,
+    "colors": [
+      "white",
+      "green",
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/hilltop-shrine-turtle-sky.jpg",
+    "fileName": "hilltop-shrine-turtle-sky.jpg",
+    "title": "Hilltop Shrine Turtle Sky",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/hilltop-shrine-turtle-sky.jpg",
+    "preview": "previews/sakura/hilltop-shrine-turtle-sky.jpg.webp",
+    "alt": "Hilltop Shrine Turtle Sky",
+    "resolution": "3505×1972",
+    "width": 3505,
+    "height": 1972,
+    "fps": null,
+    "bytes": 3826310,
+    "colors": [
+      "blue",
+      "yellow",
+      "white"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/hollow-knight-minimal-sketch.png",
+    "fileName": "hollow-knight-minimal-sketch.png",
+    "title": "Hollow Knight Minimal Sketch",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/hollow-knight-minimal-sketch.png",
+    "preview": "previews/sakura/hollow-knight-minimal-sketch.png.webp",
+    "alt": "Hollow Knight Minimal Sketch",
+    "resolution": "2752×1536",
+    "width": 2752,
+    "height": 1536,
+    "fps": null,
+    "bytes": 5938812,
+    "colors": [
+      "white"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/hornet-silksong-starlight.jpg",
+    "fileName": "hornet-silksong-starlight.jpg",
+    "title": "Hornet Silksong Starlight",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/hornet-silksong-starlight.jpg",
+    "preview": "previews/sakura/hornet-silksong-starlight.jpg.webp",
+    "alt": "Hornet Silksong Starlight",
+    "resolution": "1900×868",
+    "width": 1900,
+    "height": 868,
+    "fps": null,
+    "bytes": 208332,
+    "colors": [
+      "blue"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/ibm-bios-8x8-intel.png",
+    "fileName": "ibm-bios-8x8-intel.png",
+    "title": "Ibm Bios 8x8 Intel",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/ibm-bios-8x8-intel.png",
+    "preview": "previews/sakura/ibm-bios-8x8-intel.png.webp",
+    "alt": "Ibm Bios 8x8 Intel",
+    "resolution": "4400×2475",
+    "width": 4400,
+    "height": 2475,
+    "fps": null,
+    "bytes": 18728,
+    "colors": [
+      "black"
     ],
     "featured": false
   },
@@ -314,6 +1136,72 @@
     "featured": false
   },
   {
+    "id": "wallpapers/sakura/kiki-summer-clouds-flight.jpg",
+    "fileName": "kiki-summer-clouds-flight.jpg",
+    "title": "Kiki Summer Clouds Flight",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/kiki-summer-clouds-flight.jpg",
+    "preview": "previews/sakura/kiki-summer-clouds-flight.jpg.webp",
+    "alt": "Kiki Summer Clouds Flight",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 1677915,
+    "colors": [
+      "white",
+      "blue",
+      "green"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/kita-ikuyo-garden-monochrome.png",
+    "fileName": "kita-ikuyo-garden-monochrome.png",
+    "title": "Kita Ikuyo Garden Monochrome",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/kita-ikuyo-garden-monochrome.png",
+    "preview": "previews/sakura/kita-ikuyo-garden-monochrome.png.webp",
+    "alt": "Kita Ikuyo Garden Monochrome",
+    "resolution": "3552×2246",
+    "width": 3552,
+    "height": 2246,
+    "fps": null,
+    "bytes": 5179238,
+    "colors": [
+      "blue",
+      "black",
+      "white"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/kitsune-spirit-umbrella-sakura.jpg",
+    "fileName": "kitsune-spirit-umbrella-sakura.jpg",
+    "title": "Kitsune Spirit Umbrella Sakura",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/kitsune-spirit-umbrella-sakura.jpg",
+    "preview": "previews/sakura/kitsune-spirit-umbrella-sakura.jpg.webp",
+    "alt": "Kitsune Spirit Umbrella Sakura",
+    "resolution": "4852×2896",
+    "width": 4852,
+    "height": 2896,
+    "fps": null,
+    "bytes": 8341646,
+    "colors": [
+      "purple",
+      "blue",
+      "white"
+    ],
+    "featured": false
+  },
+  {
     "id": "wallpapers/sakura/kitten-and-songbird.jpg",
     "fileName": "kitten-and-songbird.jpg",
     "title": "Kitten And Songbird",
@@ -330,6 +1218,109 @@
     "bytes": 332803,
     "colors": [
       "pink"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/lantern-river-misty-valley.jpg",
+    "fileName": "lantern-river-misty-valley.jpg",
+    "title": "Lantern River Misty Valley",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/lantern-river-misty-valley.jpg",
+    "preview": "previews/sakura/lantern-river-misty-valley.jpg.webp",
+    "alt": "Lantern River Misty Valley",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 8841278,
+    "colors": [
+      "blue",
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/lenticular-cloud-alpine-peak.jpg",
+    "fileName": "lenticular-cloud-alpine-peak.jpg",
+    "title": "Lenticular Cloud Alpine Peak",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/lenticular-cloud-alpine-peak.jpg",
+    "preview": "previews/sakura/lenticular-cloud-alpine-peak.jpg.webp",
+    "alt": "Lenticular Cloud Alpine Peak",
+    "resolution": "4975×2890",
+    "width": 4975,
+    "height": 2890,
+    "fps": null,
+    "bytes": 2926120,
+    "colors": [
+      "blue"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/light-deer-in-dark-pixelated.png",
+    "fileName": "light-deer-in-dark-pixelated.png",
+    "title": "Light Deer In Dark Pixelated",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/light-deer-in-dark-pixelated.png",
+    "preview": "previews/sakura/light-deer-in-dark-pixelated.png.webp",
+    "alt": "Light Deer In Dark Pixelated",
+    "resolution": "1920×1080",
+    "width": 1920,
+    "height": 1080,
+    "fps": null,
+    "bytes": 35177,
+    "colors": [
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/lofi-chill-room-night.jpeg",
+    "fileName": "lofi-chill-room-night.jpeg",
+    "title": "Lofi Chill Room Night",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPEG",
+    "src": "wallpapers/sakura/lofi-chill-room-night.jpeg",
+    "preview": "previews/sakura/lofi-chill-room-night.jpeg.webp",
+    "alt": "Lofi Chill Room Night",
+    "resolution": "5824×3264",
+    "width": 5824,
+    "height": 3264,
+    "fps": null,
+    "bytes": 3181365,
+    "colors": [
+      "black",
+      "blue",
+      "orange"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/maomao-persimmon-tree.jpg",
+    "fileName": "maomao-persimmon-tree.jpg",
+    "title": "Maomao Persimmon Tree",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/maomao-persimmon-tree.jpg",
+    "preview": "previews/sakura/maomao-persimmon-tree.jpg.webp",
+    "alt": "Maomao Persimmon Tree",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 456797,
+    "colors": [
+      "white"
     ],
     "featured": false
   },
@@ -355,6 +1346,89 @@
     "featured": false
   },
   {
+    "id": "wallpapers/sakura/megastructure-station-platform.jpg",
+    "fileName": "megastructure-station-platform.jpg",
+    "title": "Megastructure Station Platform",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/megastructure-station-platform.jpg",
+    "preview": "previews/sakura/megastructure-station-platform.jpg.webp",
+    "alt": "Megastructure Station Platform",
+    "resolution": "5205×3047",
+    "width": 5205,
+    "height": 3047,
+    "fps": null,
+    "bytes": 5083483,
+    "colors": [
+      "blue",
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/meteor-shower-coastal-ride.png",
+    "fileName": "meteor-shower-coastal-ride.png",
+    "title": "Meteor Shower Coastal Ride",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/meteor-shower-coastal-ride.png",
+    "preview": "previews/sakura/meteor-shower-coastal-ride.png.webp",
+    "alt": "Meteor Shower Coastal Ride",
+    "resolution": "1600×900",
+    "width": 1600,
+    "height": 900,
+    "fps": null,
+    "bytes": 651854,
+    "colors": [
+      "blue"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/midnight-blue-valley-river.png",
+    "fileName": "midnight-blue-valley-river.png",
+    "title": "Midnight Blue Valley River",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/midnight-blue-valley-river.png",
+    "preview": "previews/sakura/midnight-blue-valley-river.png.webp",
+    "alt": "Midnight Blue Valley River",
+    "resolution": "10240×5760",
+    "width": 10240,
+    "height": 5760,
+    "fps": null,
+    "bytes": 46222234,
+    "colors": [
+      "black",
+      "blue"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/minecraft-dungeons-gate-raid.jpg",
+    "fileName": "minecraft-dungeons-gate-raid.jpg",
+    "title": "Minecraft Dungeons Gate Raid",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/minecraft-dungeons-gate-raid.jpg",
+    "preview": "previews/sakura/minecraft-dungeons-gate-raid.jpg.webp",
+    "alt": "Minecraft Dungeons Gate Raid",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 639575,
+    "colors": [
+      "black",
+      "blue"
+    ],
+    "featured": false
+  },
+  {
     "id": "wallpapers/sakura/minimalist-crimson-pagoda.jpg",
     "fileName": "minimalist-crimson-pagoda.jpg",
     "title": "Minimalist Crimson Pagoda",
@@ -371,6 +1445,49 @@
     "bytes": 157141,
     "colors": [
       "pink"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/misty-wet-highway-drive.jpg",
+    "fileName": "misty-wet-highway-drive.jpg",
+    "title": "Misty Wet Highway Drive",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/misty-wet-highway-drive.jpg",
+    "preview": "previews/sakura/misty-wet-highway-drive.jpg.webp",
+    "alt": "Misty Wet Highway Drive",
+    "resolution": "1920×1152",
+    "width": 1920,
+    "height": 1152,
+    "fps": null,
+    "bytes": 324821,
+    "colors": [
+      "white",
+      "black",
+      "orange"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/monochrome-anime-starlight-gaze.webp",
+    "fileName": "monochrome-anime-starlight-gaze.webp",
+    "title": "Monochrome Anime Starlight Gaze",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "WEBP",
+    "src": "wallpapers/sakura/monochrome-anime-starlight-gaze.webp",
+    "preview": "previews/sakura/monochrome-anime-starlight-gaze.webp.webp",
+    "alt": "Monochrome Anime Starlight Gaze",
+    "resolution": "1920×1080",
+    "width": 1920,
+    "height": 1080,
+    "fps": null,
+    "bytes": 252014,
+    "colors": [
+      "white",
+      "black"
     ],
     "featured": false
   },
@@ -396,6 +1513,27 @@
     "featured": false
   },
   {
+    "id": "wallpapers/sakura/monochrome-misty-torii-ridge.jpg",
+    "fileName": "monochrome-misty-torii-ridge.jpg",
+    "title": "Monochrome Misty Torii Ridge",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/monochrome-misty-torii-ridge.jpg",
+    "preview": "previews/sakura/monochrome-misty-torii-ridge.jpg.webp",
+    "alt": "Monochrome Misty Torii Ridge",
+    "resolution": "4000×4000",
+    "width": 4000,
+    "height": 4000,
+    "fps": null,
+    "bytes": 1353698,
+    "colors": [
+      "white",
+      "black"
+    ],
+    "featured": false
+  },
+  {
     "id": "wallpapers/sakura/moonlit-samurai-meadow.jpg",
     "fileName": "moonlit-samurai-meadow.jpg",
     "title": "Moonlit Samurai Meadow",
@@ -412,6 +1550,49 @@
     "bytes": 7725680,
     "colors": [
       "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/moonrise-rural-twilight-fields.jpg",
+    "fileName": "moonrise-rural-twilight-fields.jpg",
+    "title": "Moonrise Rural Twilight Fields",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/moonrise-rural-twilight-fields.jpg",
+    "preview": "previews/sakura/moonrise-rural-twilight-fields.jpg.webp",
+    "alt": "Moonrise Rural Twilight Fields",
+    "resolution": "5640×2400",
+    "width": 5640,
+    "height": 2400,
+    "fps": null,
+    "bytes": 2638343,
+    "colors": [
+      "blue",
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/mount-hood-golden-peak.jpg",
+    "fileName": "mount-hood-golden-peak.jpg",
+    "title": "Mount Hood Golden Peak",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/mount-hood-golden-peak.jpg",
+    "preview": "previews/sakura/mount-hood-golden-peak.jpg.webp",
+    "alt": "Mount Hood Golden Peak",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 917087,
+    "colors": [
+      "black",
+      "blue",
+      "white"
     ],
     "featured": false
   },
@@ -433,6 +1614,220 @@
     "colors": [
       "black",
       "red"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/pastel-ringed-planet-peaks.png",
+    "fileName": "pastel-ringed-planet-peaks.png",
+    "title": "Pastel Ringed Planet Peaks",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/pastel-ringed-planet-peaks.png",
+    "preview": "previews/sakura/pastel-ringed-planet-peaks.png.webp",
+    "alt": "Pastel Ringed Planet Peaks",
+    "resolution": "7680×4320",
+    "width": 7680,
+    "height": 4320,
+    "fps": null,
+    "bytes": 26872874,
+    "colors": [
+      "pink",
+      "blue",
+      "white"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/pastel-sunset-clouds.jpg",
+    "fileName": "pastel-sunset-clouds.jpg",
+    "title": "Pastel Sunset Clouds",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/pastel-sunset-clouds.jpg",
+    "preview": "previews/sakura/pastel-sunset-clouds.jpg.webp",
+    "alt": "Pastel Sunset Clouds",
+    "resolution": "1920×1080",
+    "width": 1920,
+    "height": 1080,
+    "fps": null,
+    "bytes": 627023,
+    "colors": [
+      "pink",
+      "purple",
+      "blue"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/pink-dusk-stag-lake.png",
+    "fileName": "pink-dusk-stag-lake.png",
+    "title": "Pink Dusk Stag Lake",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/pink-dusk-stag-lake.png",
+    "preview": "previews/sakura/pink-dusk-stag-lake.png.webp",
+    "alt": "Pink Dusk Stag Lake",
+    "resolution": "9765×5376",
+    "width": 9765,
+    "height": 5376,
+    "fps": null,
+    "bytes": 36786501,
+    "colors": [
+      "pink",
+      "purple"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/pink-nebula-starfield.jpg",
+    "fileName": "pink-nebula-starfield.jpg",
+    "title": "Pink Nebula Starfield",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/pink-nebula-starfield.jpg",
+    "preview": "previews/sakura/pink-nebula-starfield.jpg.webp",
+    "alt": "Pink Nebula Starfield",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 3266584,
+    "colors": [
+      "purple",
+      "blue",
+      "pink"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/pixel-balcony-black-cat.png",
+    "fileName": "pixel-balcony-black-cat.png",
+    "title": "Pixel Balcony Black Cat",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/pixel-balcony-black-cat.png",
+    "preview": "previews/sakura/pixel-balcony-black-cat.png.webp",
+    "alt": "Pixel Balcony Black Cat",
+    "resolution": "1920×1080",
+    "width": 1920,
+    "height": 1080,
+    "fps": null,
+    "bytes": 95845,
+    "colors": [
+      "blue",
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/pixel-snowy-mountain-lake.png",
+    "fileName": "pixel-snowy-mountain-lake.png",
+    "title": "Pixel Snowy Mountain Lake",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/pixel-snowy-mountain-lake.png",
+    "preview": "previews/sakura/pixel-snowy-mountain-lake.png.webp",
+    "alt": "Pixel Snowy Mountain Lake",
+    "resolution": "3200×1656",
+    "width": 3200,
+    "height": 1656,
+    "fps": null,
+    "bytes": 60656,
+    "colors": [
+      "blue"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/pixel-sunset-corner-shop.png",
+    "fileName": "pixel-sunset-corner-shop.png",
+    "title": "Pixel Sunset Corner Shop",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/pixel-sunset-corner-shop.png",
+    "preview": "previews/sakura/pixel-sunset-corner-shop.png.webp",
+    "alt": "Pixel Sunset Corner Shop",
+    "resolution": "5200×5200",
+    "width": 5200,
+    "height": 5200,
+    "fps": null,
+    "bytes": 209687,
+    "colors": [
+      "blue",
+      "orange",
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/plague-doctor-obsidian.jpg",
+    "fileName": "plague-doctor-obsidian.jpg",
+    "title": "Plague Doctor Obsidian",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/plague-doctor-obsidian.jpg",
+    "preview": "previews/sakura/plague-doctor-obsidian.jpg.webp",
+    "alt": "Plague Doctor Obsidian",
+    "resolution": "1920×1080",
+    "width": 1920,
+    "height": 1080,
+    "fps": null,
+    "bytes": 21085,
+    "colors": [
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/prairie-hills-storm-cloud.png",
+    "fileName": "prairie-hills-storm-cloud.png",
+    "title": "Prairie Hills Storm Cloud",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/prairie-hills-storm-cloud.png",
+    "preview": "previews/sakura/prairie-hills-storm-cloud.png.webp",
+    "alt": "Prairie Hills Storm Cloud",
+    "resolution": "2560×1440",
+    "width": 2560,
+    "height": 1440,
+    "fps": null,
+    "bytes": 5903288,
+    "colors": [
+      "black",
+      "blue",
+      "white"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/raiden-shogun-electro-blade.png",
+    "fileName": "raiden-shogun-electro-blade.png",
+    "title": "Raiden Shogun Electro Blade",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/raiden-shogun-electro-blade.png",
+    "preview": "previews/sakura/raiden-shogun-electro-blade.png.webp",
+    "alt": "Raiden Shogun Electro Blade",
+    "resolution": "2912×1632",
+    "width": 2912,
+    "height": 1632,
+    "fps": null,
+    "bytes": 4336782,
+    "colors": [
+      "blue",
+      "purple",
+      "pink"
     ],
     "featured": false
   },
@@ -502,6 +1897,49 @@
     "featured": false
   },
   {
+    "id": "wallpapers/sakura/rainy-pier-standoff.png",
+    "fileName": "rainy-pier-standoff.png",
+    "title": "Rainy Pier Standoff",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/rainy-pier-standoff.png",
+    "preview": "previews/sakura/rainy-pier-standoff.png.webp",
+    "alt": "Rainy Pier Standoff",
+    "resolution": "3440×2155",
+    "width": 3440,
+    "height": 2155,
+    "fps": null,
+    "bytes": 11495499,
+    "colors": [
+      "white",
+      "blue",
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/rainy-subway-entrance-umbrellas.png",
+    "fileName": "rainy-subway-entrance-umbrellas.png",
+    "title": "Rainy Subway Entrance Umbrellas",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/rainy-subway-entrance-umbrellas.png",
+    "preview": "previews/sakura/rainy-subway-entrance-umbrellas.png.webp",
+    "alt": "Rainy Subway Entrance Umbrellas",
+    "resolution": "1920×1080",
+    "width": 1920,
+    "height": 1080,
+    "fps": null,
+    "bytes": 4055605,
+    "colors": [
+      "blue",
+      "black"
+    ],
+    "featured": false
+  },
+  {
     "id": "wallpapers/sakura/rainy-tokyo-overpass.png",
     "fileName": "rainy-tokyo-overpass.png",
     "title": "Rainy Tokyo Overpass",
@@ -543,6 +1981,92 @@
     "featured": false
   },
   {
+    "id": "wallpapers/sakura/red-demon-girl-lanterns.png",
+    "fileName": "red-demon-girl-lanterns.png",
+    "title": "Red Demon Girl Lanterns",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/red-demon-girl-lanterns.png",
+    "preview": "previews/sakura/red-demon-girl-lanterns.png.webp",
+    "alt": "Red Demon Girl Lanterns",
+    "resolution": "3440×2580",
+    "width": 3440,
+    "height": 2580,
+    "fps": null,
+    "bytes": 12283477,
+    "colors": [
+      "black",
+      "red"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/rooftop-terrace-daydream.jpg",
+    "fileName": "rooftop-terrace-daydream.jpg",
+    "title": "Rooftop Terrace Daydream",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/rooftop-terrace-daydream.jpg",
+    "preview": "previews/sakura/rooftop-terrace-daydream.jpg.webp",
+    "alt": "Rooftop Terrace Daydream",
+    "resolution": "1920×1080",
+    "width": 1920,
+    "height": 1080,
+    "fps": null,
+    "bytes": 600815,
+    "colors": [
+      "white",
+      "pink",
+      "blue"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/rural-village-summer-cloud.jpg",
+    "fileName": "rural-village-summer-cloud.jpg",
+    "title": "Rural Village Summer Cloud",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/rural-village-summer-cloud.jpg",
+    "preview": "previews/sakura/rural-village-summer-cloud.jpg.webp",
+    "alt": "Rural Village Summer Cloud",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 621464,
+    "colors": [
+      "blue",
+      "green",
+      "orange"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/sakura-cliff-lava-falls.jpg",
+    "fileName": "sakura-cliff-lava-falls.jpg",
+    "title": "Sakura Cliff Lava Falls",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/sakura-cliff-lava-falls.jpg",
+    "preview": "previews/sakura/sakura-cliff-lava-falls.jpg.webp",
+    "alt": "Sakura Cliff Lava Falls",
+    "resolution": "1920×1200",
+    "width": 1920,
+    "height": 1200,
+    "fps": null,
+    "bytes": 271410,
+    "colors": [
+      "blue",
+      "pink"
+    ],
+    "featured": false
+  },
+  {
     "id": "wallpapers/sakura/sakura-fuji-serenity.jpg",
     "fileName": "sakura-fuji-serenity.jpg",
     "title": "Sakura Fuji Serenity",
@@ -560,6 +2084,27 @@
     "colors": [
       "red",
       "pink"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/sakura-rural-jr-train.jpg",
+    "fileName": "sakura-rural-jr-train.jpg",
+    "title": "Sakura Rural Jr Train",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/sakura-rural-jr-train.jpg",
+    "preview": "previews/sakura/sakura-rural-jr-train.jpg.webp",
+    "alt": "Sakura Rural Jr Train",
+    "resolution": "3840×2012",
+    "width": 3840,
+    "height": 2012,
+    "fps": null,
+    "bytes": 2937012,
+    "colors": [
+      "pink",
+      "blue"
     ],
     "featured": false
   },
@@ -647,6 +2192,109 @@
     "featured": false
   },
   {
+    "id": "wallpapers/sakura/silksong-hornet-lace-duel.jpg",
+    "fileName": "silksong-hornet-lace-duel.jpg",
+    "title": "Silksong Hornet Lace Duel",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/silksong-hornet-lace-duel.jpg",
+    "preview": "previews/sakura/silksong-hornet-lace-duel.jpg.webp",
+    "alt": "Silksong Hornet Lace Duel",
+    "resolution": "1199×638",
+    "width": 1199,
+    "height": 638,
+    "fps": null,
+    "bytes": 691596,
+    "colors": [
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/sky-whale-sunset-clouds.jpg",
+    "fileName": "sky-whale-sunset-clouds.jpg",
+    "title": "Sky Whale Sunset Clouds",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/sky-whale-sunset-clouds.jpg",
+    "preview": "previews/sakura/sky-whale-sunset-clouds.jpg.webp",
+    "alt": "Sky Whale Sunset Clouds",
+    "resolution": "8006×2304",
+    "width": 8006,
+    "height": 2304,
+    "fps": null,
+    "bytes": 3483205,
+    "colors": [
+      "blue",
+      "red",
+      "orange"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/snow-train-traveler-standoff.png",
+    "fileName": "snow-train-traveler-standoff.png",
+    "title": "Snow Train Traveler Standoff",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/snow-train-traveler-standoff.png",
+    "preview": "previews/sakura/snow-train-traveler-standoff.png.webp",
+    "alt": "Snow Train Traveler Standoff",
+    "resolution": "1920×1080",
+    "width": 1920,
+    "height": 1080,
+    "fps": null,
+    "bytes": 3615729,
+    "colors": [
+      "blue",
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/snowfall-conical-hat-maiden.jpg",
+    "fileName": "snowfall-conical-hat-maiden.jpg",
+    "title": "Snowfall Conical Hat Maiden",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/snowfall-conical-hat-maiden.jpg",
+    "preview": "previews/sakura/snowfall-conical-hat-maiden.jpg.webp",
+    "alt": "Snowfall Conical Hat Maiden",
+    "resolution": "4096×2561",
+    "width": 4096,
+    "height": 2561,
+    "fps": null,
+    "bytes": 1339121,
+    "colors": [
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/snowy-road-twilight-walk.png",
+    "fileName": "snowy-road-twilight-walk.png",
+    "title": "Snowy Road Twilight Walk",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/snowy-road-twilight-walk.png",
+    "preview": "previews/sakura/snowy-road-twilight-walk.png.webp",
+    "alt": "Snowy Road Twilight Walk",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 20427132,
+    "colors": [
+      "blue"
+    ],
+    "featured": false
+  },
+  {
     "id": "wallpapers/sakura/starlight-torii-samurai.jpg",
     "fileName": "starlight-torii-samurai.jpg",
     "title": "Starlight Torii Samurai",
@@ -665,6 +2313,48 @@
       "blue",
       "black",
       "purple"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/starry-dusk-amber-clouds.png",
+    "fileName": "starry-dusk-amber-clouds.png",
+    "title": "Starry Dusk Amber Clouds",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/starry-dusk-amber-clouds.png",
+    "preview": "previews/sakura/starry-dusk-amber-clouds.png.webp",
+    "alt": "Starry Dusk Amber Clouds",
+    "resolution": "1920×1080",
+    "width": 1920,
+    "height": 1080,
+    "fps": null,
+    "bytes": 4263541,
+    "colors": [
+      "black",
+      "red"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/suburban-sunset-powerlines.jpg",
+    "fileName": "suburban-sunset-powerlines.jpg",
+    "title": "Suburban Sunset Powerlines",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/suburban-sunset-powerlines.jpg",
+    "preview": "previews/sakura/suburban-sunset-powerlines.jpg.webp",
+    "alt": "Suburban Sunset Powerlines",
+    "resolution": "4448×2582",
+    "width": 4448,
+    "height": 2582,
+    "fps": null,
+    "bytes": 3056389,
+    "colors": [
+      "blue",
+      "white"
     ],
     "featured": false
   },
@@ -690,6 +2380,154 @@
     "featured": false
   },
   {
+    "id": "wallpapers/sakura/summer-utility-pole-clouds.jpg",
+    "fileName": "summer-utility-pole-clouds.jpg",
+    "title": "Summer Utility Pole Clouds",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/summer-utility-pole-clouds.jpg",
+    "preview": "previews/sakura/summer-utility-pole-clouds.jpg.webp",
+    "alt": "Summer Utility Pole Clouds",
+    "resolution": "3840×2714",
+    "width": 3840,
+    "height": 2714,
+    "fps": null,
+    "bytes": 1351574,
+    "colors": [
+      "white"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/sunlit-meadow-lakeside-cabin.jpg",
+    "fileName": "sunlit-meadow-lakeside-cabin.jpg",
+    "title": "Sunlit Meadow Lakeside Cabin",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/sunlit-meadow-lakeside-cabin.jpg",
+    "preview": "previews/sakura/sunlit-meadow-lakeside-cabin.jpg.webp",
+    "alt": "Sunlit Meadow Lakeside Cabin",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 1113235,
+    "colors": [
+      "white",
+      "yellow",
+      "blue"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/sunny-corner-bakery-street.jpg",
+    "fileName": "sunny-corner-bakery-street.jpg",
+    "title": "Sunny Corner Bakery Street",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/sunny-corner-bakery-street.jpg",
+    "preview": "previews/sakura/sunny-corner-bakery-street.jpg.webp",
+    "alt": "Sunny Corner Bakery Street",
+    "resolution": "3804×2545",
+    "width": 3804,
+    "height": 2545,
+    "fps": null,
+    "bytes": 2419962,
+    "colors": [
+      "blue",
+      "white"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/sunny-town-crosswalk-sky.png",
+    "fileName": "sunny-town-crosswalk-sky.png",
+    "title": "Sunny Town Crosswalk Sky",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/sunny-town-crosswalk-sky.png",
+    "preview": "previews/sakura/sunny-town-crosswalk-sky.png.webp",
+    "alt": "Sunny Town Crosswalk Sky",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 14133479,
+    "colors": [
+      "blue",
+      "white"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/sunset-panel-city-statue.jpg",
+    "fileName": "sunset-panel-city-statue.jpg",
+    "title": "Sunset Panel City Statue",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/sunset-panel-city-statue.jpg",
+    "preview": "previews/sakura/sunset-panel-city-statue.jpg.webp",
+    "alt": "Sunset Panel City Statue",
+    "resolution": "4223×2020",
+    "width": 4223,
+    "height": 2020,
+    "fps": null,
+    "bytes": 4681051,
+    "colors": [
+      "black",
+      "blue",
+      "red"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/sunset-pine-river-pastel.jpg",
+    "fileName": "sunset-pine-river-pastel.jpg",
+    "title": "Sunset Pine River Pastel",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/sunset-pine-river-pastel.jpg",
+    "preview": "previews/sakura/sunset-pine-river-pastel.jpg.webp",
+    "alt": "Sunset Pine River Pastel",
+    "resolution": "5460×3072",
+    "width": 5460,
+    "height": 3072,
+    "fps": null,
+    "bytes": 585500,
+    "colors": [
+      "blue",
+      "pink",
+      "purple"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/teal-stag-mountain-lake.png",
+    "fileName": "teal-stag-mountain-lake.png",
+    "title": "Teal Stag Mountain Lake",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/teal-stag-mountain-lake.png",
+    "preview": "previews/sakura/teal-stag-mountain-lake.png.webp",
+    "alt": "Teal Stag Mountain Lake",
+    "resolution": "5600×4200",
+    "width": 5600,
+    "height": 4200,
+    "fps": null,
+    "bytes": 15164875,
+    "colors": [
+      "blue"
+    ],
+    "featured": false
+  },
+  {
     "id": "wallpapers/sakura/toji-fushiguro-monochrome.jpg",
     "fileName": "toji-fushiguro-monochrome.jpg",
     "title": "Toji Fushiguro Monochrome",
@@ -706,6 +2544,153 @@
     "bytes": 4717311,
     "colors": [
       "white"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/torii-sunrise-grass-horizon.jpg",
+    "fileName": "torii-sunrise-grass-horizon.jpg",
+    "title": "Torii Sunrise Grass Horizon",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/torii-sunrise-grass-horizon.jpg",
+    "preview": "previews/sakura/torii-sunrise-grass-horizon.jpg.webp",
+    "alt": "Torii Sunrise Grass Horizon",
+    "resolution": "5640×2400",
+    "width": 5640,
+    "height": 2400,
+    "fps": null,
+    "bytes": 2851883,
+    "colors": [
+      "blue"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/train-window-headphones-sleep.png",
+    "fileName": "train-window-headphones-sleep.png",
+    "title": "Train Window Headphones Sleep",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/train-window-headphones-sleep.png",
+    "preview": "previews/sakura/train-window-headphones-sleep.png.webp",
+    "alt": "Train Window Headphones Sleep",
+    "resolution": "2880×1620",
+    "width": 2880,
+    "height": 1620,
+    "fps": null,
+    "bytes": 3961273,
+    "colors": [
+      "black",
+      "orange"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/travelers-horizon-glowing-spire.jpg",
+    "fileName": "travelers-horizon-glowing-spire.jpg",
+    "title": "Travelers Horizon Glowing Spire",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/travelers-horizon-glowing-spire.jpg",
+    "preview": "previews/sakura/travelers-horizon-glowing-spire.jpg.webp",
+    "alt": "Travelers Horizon Glowing Spire",
+    "resolution": "2500×1153",
+    "width": 2500,
+    "height": 1153,
+    "fps": null,
+    "bytes": 571362,
+    "colors": [
+      "black",
+      "blue",
+      "purple"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/tunnel-exit-summer-cloud-road.png",
+    "fileName": "tunnel-exit-summer-cloud-road.png",
+    "title": "Tunnel Exit Summer Cloud Road",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/tunnel-exit-summer-cloud-road.png",
+    "preview": "previews/sakura/tunnel-exit-summer-cloud-road.png.webp",
+    "alt": "Tunnel Exit Summer Cloud Road",
+    "resolution": "2560×1440",
+    "width": 2560,
+    "height": 1440,
+    "fps": null,
+    "bytes": 7706585,
+    "colors": [
+      "blue",
+      "white",
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/tux-penguin-obsidian.png",
+    "fileName": "tux-penguin-obsidian.png",
+    "title": "Tux Penguin Obsidian",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/tux-penguin-obsidian.png",
+    "preview": "previews/sakura/tux-penguin-obsidian.png.webp",
+    "alt": "Tux Penguin Obsidian",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 52706,
+    "colors": [
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/twilight-coral-clouds.jpg",
+    "fileName": "twilight-coral-clouds.jpg",
+    "title": "Twilight Coral Clouds",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/twilight-coral-clouds.jpg",
+    "preview": "previews/sakura/twilight-coral-clouds.jpg.webp",
+    "alt": "Twilight Coral Clouds",
+    "resolution": "3000×1689",
+    "width": 3000,
+    "height": 1689,
+    "fps": null,
+    "bytes": 540307,
+    "colors": [
+      "blue",
+      "black",
+      "pink"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/twin-pillars-moonlit-shrine.png",
+    "fileName": "twin-pillars-moonlit-shrine.png",
+    "title": "Twin Pillars Moonlit Shrine",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/twin-pillars-moonlit-shrine.png",
+    "preview": "previews/sakura/twin-pillars-moonlit-shrine.png.webp",
+    "alt": "Twin Pillars Moonlit Shrine",
+    "resolution": "1920×1097",
+    "width": 1920,
+    "height": 1097,
+    "fps": null,
+    "bytes": 2208115,
+    "colors": [
+      "blue"
     ],
     "featured": false
   },
@@ -732,6 +2717,27 @@
     "featured": false
   },
   {
+    "id": "wallpapers/sakura/violet-forest-sunbeams.jpg",
+    "fileName": "violet-forest-sunbeams.jpg",
+    "title": "Violet Forest Sunbeams",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/violet-forest-sunbeams.jpg",
+    "preview": "previews/sakura/violet-forest-sunbeams.jpg.webp",
+    "alt": "Violet Forest Sunbeams",
+    "resolution": "5460×3072",
+    "width": 5460,
+    "height": 3072,
+    "fps": null,
+    "bytes": 469471,
+    "colors": [
+      "blue",
+      "black"
+    ],
+    "featured": false
+  },
+  {
     "id": "wallpapers/sakura/violet-ink-silhouette.png",
     "fileName": "violet-ink-silhouette.png",
     "title": "Violet Ink Silhouette",
@@ -747,6 +2753,88 @@
     "fps": null,
     "bytes": 5405809,
     "colors": [
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/virtuous-contract-lunar-tears.png",
+    "fileName": "virtuous-contract-lunar-tears.png",
+    "title": "Virtuous Contract Lunar Tears",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/virtuous-contract-lunar-tears.png",
+    "preview": "previews/sakura/virtuous-contract-lunar-tears.png.webp",
+    "alt": "Virtuous Contract Lunar Tears",
+    "resolution": "1920×1080",
+    "width": 1920,
+    "height": 1080,
+    "fps": null,
+    "bytes": 285060,
+    "colors": [
+      "black"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/windows-classic-bliss.jpg",
+    "fileName": "windows-classic-bliss.jpg",
+    "title": "Windows Classic Bliss",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/windows-classic-bliss.jpg",
+    "preview": "previews/sakura/windows-classic-bliss.jpg.webp",
+    "alt": "Windows Classic Bliss",
+    "resolution": "1920×1080",
+    "width": 1920,
+    "height": 1080,
+    "fps": null,
+    "bytes": 300693,
+    "colors": [
+      "blue",
+      "green"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/windows-vista.jpg",
+    "fileName": "windows-vista.jpg",
+    "title": "Windows Vista",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "JPG",
+    "src": "wallpapers/sakura/windows-vista.jpg",
+    "preview": "previews/sakura/windows-vista.jpg.webp",
+    "alt": "Windows Vista",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 7035202,
+    "colors": [
+      "blue"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/windows-xp-bliss-dreamscape.png",
+    "fileName": "windows-xp-bliss-dreamscape.png",
+    "title": "Windows Xp Bliss Dreamscape",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/windows-xp-bliss-dreamscape.png",
+    "preview": "previews/sakura/windows-xp-bliss-dreamscape.png.webp",
+    "alt": "Windows Xp Bliss Dreamscape",
+    "resolution": "2171×1618",
+    "width": 2171,
+    "height": 1618,
+    "fps": null,
+    "bytes": 5396084,
+    "colors": [
+      "blue",
       "black"
     ],
     "featured": false
@@ -769,6 +2857,46 @@
     "colors": [
       "white",
       "purple",
+      "pink"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/wisteria-forest-butterflies.png",
+    "fileName": "wisteria-forest-butterflies.png",
+    "title": "Wisteria Forest Butterflies",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/wisteria-forest-butterflies.png",
+    "preview": "previews/sakura/wisteria-forest-butterflies.png.webp",
+    "alt": "Wisteria Forest Butterflies",
+    "resolution": "4400×2736",
+    "width": 4400,
+    "height": 2736,
+    "fps": null,
+    "bytes": 6650117,
+    "colors": [
+      "blue"
+    ],
+    "featured": false
+  },
+  {
+    "id": "wallpapers/sakura/yae-miko-shrine-horizon.png",
+    "fileName": "yae-miko-shrine-horizon.png",
+    "title": "Yae Miko Shrine Horizon",
+    "collection": "sakura",
+    "kind": "still",
+    "format": "PNG",
+    "src": "wallpapers/sakura/yae-miko-shrine-horizon.png",
+    "preview": "previews/sakura/yae-miko-shrine-horizon.png.webp",
+    "alt": "Yae Miko Shrine Horizon",
+    "resolution": "3840×2160",
+    "width": 3840,
+    "height": 2160,
+    "fps": null,
+    "bytes": 3277269,
+    "colors": [
       "pink"
     ],
     "featured": false
